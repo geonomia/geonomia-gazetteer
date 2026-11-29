@@ -662,7 +662,7 @@ if __name__ == "__main__":
     parser.add_argument("--extension", default="spatialite")
     parser.add_argument("--output", default=str(ROOT / "data" / "georef-results.tsv"))
     parser.add_argument("--review", default=str(ROOT / "data" / "georef-review.tsv"))
-    parser.add_argument("--decisions", default=str(ROOT / "data" / "georef-decisions.tsv"),
+    parser.add_argument("--decisions", default=str(ROOT / "resources" / "georef-decisions.tsv"),
                         help="reviewed decisions (key, decision, remarks), applied on "
                              "every run; they override the automatic georeference")
     parser.add_argument("--cluster-context",

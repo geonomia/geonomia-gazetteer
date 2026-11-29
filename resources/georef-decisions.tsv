@@ -1,0 +1,716 @@
+key	decision	remarks
+malacca	unit:MYS.6_1	Malacca alone taken as the settlement or state of Malacca, not the town.
+malaya, selangor	unit:MYS.15_1	Selangor named as the state.
+sook plain f. reserve	feature:1734086:8000	Hutan Rizab Sook Plain; extent estimated from the reserve's size.
+kabili f. r	feature:1734004:5000	Kabili F.R. taken as Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+kabili forest res. sandakan	feature:1734004:5000	Kabili Forest Reserve taken as Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+banguey island. british north borneo	feature:1736428:18000	Banguey is the old spelling of Pulau Banggi; extent covers the whole island.
+british north borneo; banguey island	feature:1736428:18000	Banguey is the old spelling of Pulau Banggi; extent covers the whole island.
+pulau penang.; penang	feature:1735107:15000	Penang Island; extent covers the whole island.
+1 st div. g. tabai near gold mine	unit:MYS.14.2_1	Gunung Tabai not in gazetteer; 1st Division (Kuching) and the gold mine taken as the Bau goldfield (georeferencer knowledge).
+[bahit retu]	none	Names (Bahit Retu) not found in the gazetteer and no state given.
+[gunong auya selakawi]	none	Names (Gunong Auya Selakawi) not found in the gazetteer and no state given.
+[kurala lmepa]	none	Kurala Lmepa not found; possibly a misreading of Kuala Lumpur, too uncertain to use.
+[prov. n. roppal; between rowg of rabago]	none	Names not found in the gazetteer and no state given.
+[sungei pehani]	none	Sungei Pehani not found in the gazetteer and no state given.
+about 3 miles south-eat of kampong bawigg	offset:1756202:4828:135:2000	Bawigg taken as Kampung Bawing (Bengkoka Peninsula); about 3 miles SE.
+banguay is; brit n. borneo	feature:1736428:18000	Banguay is the old spelling of Pulau Banggi; extent covers the whole island.
+bau	unit:MYS.14.2_1	Bau alone: town and district not distinguishable, so the district is used.
+bau hills at tai tan mine area ca. 5 km sw of bau	feature:1742188:3000	Tai Tan taken as Tai Ton Mine, consistent with ca. 5 km SW of Bau.
+bembangan river	feature:1736632:12000	Bembangan River is on Mount Kinabalu (georeferencer knowledge) and not in the gazetteer; extent covers the mountain.
+bembangan river. borneo	feature:1736632:12000	Bembangan River is on Mount Kinabalu (georeferencer knowledge) and not in the gazetteer; extent covers the mountain.
+boreno	none	Borneo only.
+borneo	none	Borneo only.
+borneo.; bau	unit:MYS.14.2_1	Bau: town and district not distinguishable, so the district is used.
+borneo; [tampossuk.; koung]	unit:MYS.13.5_1	Tampossuk taken as Tempasuk and Koung as Kaung, both in Kota Belud district.
+borneo; kampung koingaran	unit:MYS.13_1	Kampung Koingaran not in gazetteer; Sabah assumed, as for the other 'Borneo; Kampung ...' labels in this set.
+brit. north borneo; [balambaiyaw]	unit:MYS.13_1	British North Borneo = Sabah; Balambaiyaw not in gazetteer.
+brit. north borneo; [kudah]	unit:MYS.13_1	British North Borneo = Sabah; Kudah not in gazetteer (possibly Kudat).
+broneo, sabahang mt	none	Sabahang Mt not found; no state given.
+bt. jambusam, bau, 1st div	feature:1773171:3000	Bukit Jambusam taken as the hill at Jambusan village, Bau.
+bukit daya, bau	unit:MYS.14.2_1	Bukit Daya not in gazetteer; Bau district.
+bukit gemuk	unit:MYS.13.22_1	Bukit Gemuk not in gazetteer; other labels in this set place it in Tawau district.
+bukit jambusam, bau, 1st division	feature:1773171:3000	Bukit Jambusam taken as the hill at Jambusan village, Bau.
+bukit kinakubangan	unit:MYS.13.17_1	Bukit Kinakubangan not in gazetteer; other labels in this set place it in Ranau district.
+bukit kulung	unit:MYS.13.17_1	Bukit Kulung not in gazetteer; other labels in this set place Bukit Kulong in Ranau district.
+district bau; lime stone hills	unit:MYS.14.2_1	Bau district; limestone hills not located more closely.
+district jeselton. pulau sapanggar	feature:1736683:1500	Jeselton = Jesselton (Kota Kinabalu); Pulau Sapanggar = Pulau Sapangar.
+division 5. [unsure placement] bakelalan	feature:1737624:3000	Bakelalan = Ba Kelalan, Lawas (5th Division).
+forest opposite kg. dingkahang; district penempang	feature:7769362	Kg. Dingkahang taken as Kampung Dungkahang, Penampang.
+gunung lambuk	none	Gunung Lambuk not found; possibly Gunung Lambak (Johor), too uncertain without a state.
+kamangsian	none	Kamangsian not found; no state given.
+kelabit highland	feature:1737824:30000	Kelabit Highlands, centred on Bario; extent covers the plateau.
+kelabit highland, 4th division	feature:1737824:30000	Kelabit Highlands, centred on Bario; extent covers the plateau.
+long mio	none	Long Mio not found in the gazetteer; no state given.
+long mio-just across the river	none	Long Mio not found in the gazetteer; no state given.
+lunsad, mutunggung	none	Lunsad and Mutunggung not found; no state given.
+malaya	none	Malaya only.
+marai parai	feature:1736632:12000	Marai Parai is a spur on the west side of Mount Kinabalu (georeferencer knowledge); extent covers the mountain.
+north borneo	unit:MYS.13_1	North Borneo = Sabah.
+north borneo; f. d. kalatuan secondary forest	unit:MYS.13_1	North Borneo = Sabah; Kalatuan not in gazetteer.
+p. radang	none	Names not found in the gazetteer and no state given.
+penaturan river	none	Names not found in the gazetteer and no state given.
+penibukan	feature:1736632:12000	Penibukan is a ridge on the west side of Mount Kinabalu (georeferencer knowledge); extent covers the mountain.
+penibukan. ridge w. of camp	feature:1736632:12000	Penibukan is a ridge on the west side of Mount Kinabalu (georeferencer knowledge); extent covers the mountain.
+pig hill	feature:1736632:12000	Pig Hill is on the east side of Mount Kinabalu (as other labels in this set say); extent covers the mountain.
+pulau lankani; coah	none	Pulau Lankani/Laukani and Coah not found; possibly Langkawi, too uncertain.
+pulau laukani; coah	none	Pulau Lankani/Laukani and Coah not found; possibly Langkawi, too uncertain.
+river side of sg. ruku-ruku	feature:1733560:10000	Sungai Ruku-Ruku is near Telupid (as other labels in this set say); not in gazetteer.
+s.l	none	Sine loco.
+sankaari	none	Sankaari not found; no state given.
+sumit gunong marud	feature:1905135:1000	Gunong Marud taken as Gunung Murud; summit.
+sungai ruku-ruku	feature:1733560:10000	Sungai Ruku-Ruku is near Telupid (as other labels in this set say); not in gazetteer.
+tagopi	unit:MYS.13_1	Tagopi not in gazetteer; Sabah (North Borneo) assumed.
+tagopi, n.borneo	unit:MYS.13_1	Tagopi not in gazetteer; Sabah (North Borneo) assumed.
+taiton gold mine, bau, 1st div	feature:1742188:2000	Taiton = Tai Ton gold mine, Bau.
+taiton gold mine, bau, 1st division	feature:1742188:2000	Taiton = Tai Ton gold mine, Bau.
+taiton limestone hill, bau limestone hills, 1 st div	feature:1742190:3000	Taiton = Tai Ton, Bau; limestone hill near the village.
+taiton limestone hill, bau limestone hills, 1st division	feature:1742190:3000	Taiton = Tai Ton, Bau; limestone hill near the village.
+borneo; bau district: bau hills at tai tan mine area ca. 5 km sw of bau	feature:1742188:3000	Tai Tan taken as Tai Ton Mine, consistent with ca. 5 km SW of Bau.
+tanjong prass	none	Tanjong Prass not found; no state given.
+trees up to 20 m tall, sometimes secondary in gold and limestone mines	none	Habitat description only.
+weld hill's reserve, [kuala lumpar]	unit:MYS.4.1_1	Weld Hill Reserve, Kuala Lumpur (Kuala Lumpar); reserve not in gazetteer.
+马来群岛	none	Malay Archipelago only.
+a tenang. b nb. pinloss	feature:1732849	Tenang, Segamat; Pinloss not found.
+johore; 1 m.s. gemas to tampin	offset:1734885:1609:253:2000	1 milestone from Gemas towards Tampin; road distance taken as straight line.
+bt. tawai, forest reserve. district: telupid	feature:1733561:4000	Bukit Tawai near Telupid = Tawai (MT) in the gazetteer; the service's match was an unrelated Bukit Tawai in Johor.
+bt. tawai, keramuok, telupid	feature:1733561:4000	Bukit Tawai near Telupid = Tawai (MT) in the gazetteer; the service's match was an unrelated Bukit Tawai in Johor.
+bukit tawai, keramuok; district telupid	feature:1733561:4000	Bukit Tawai near Telupid = Tawai (MT) in the gazetteer; the service's match was an unrelated Bukit Tawai in Johor.
+5 1/2 mile kota tinggi-mawai road	offset:1732738:8851:24:500	5.5 miles from Kota Tinggi along the Mawai road; road distance taken as straight line towards Mawai.
+5 1/2 mile kota tinggi-mawai road: johore	offset:1732738:8851:24:500	5.5 miles from Kota Tinggi along the Mawai road; road distance taken as straight line towards Mawai.
+5½ mile kota tinggi-mawai road: johore	offset:1732738:8851:24:500	5.5 miles from Kota Tinggi along the Mawai road; road distance taken as straight line towards Mawai.
+kledang saiong f.r	feature:1761210:10000	Kledang Saiong F.R. is on the Keledang Range, Perak (georeferencer knowledge); the service matched an unrelated Kledang in Johor.
+main road kota tinggi	feature:1732738:5000	Main road at Kota Tinggi town.
+flora of malaya. n.w. johore, g. ledang (mt. ophir). ulu s. belemang	feature:1732844:3000	Gunung Ledang (Mt. Ophir); Ulu Sungai Belemang not in gazetteer.
+n. w. johore, g. ledang (mt. ophir). ulu s. belemang	feature:1732844:3000	Gunung Ledang (Mt. Ophir); Ulu Sungai Belemang not in gazetteer.
+n.w. johore, g. ledang (mt. ophir). ulu s. belemang	feature:1732844:3000	Gunung Ledang (Mt. Ophir); Ulu Sungai Belemang not in gazetteer.
+flora of pahang, malaya. tanjong ruit, pulau tioman	feature:1734950:1000	Tanjung Ruit, Pulau Tioman (Tioman is in Pahang; GADM assigns it to Mersing, Johor).
+gunung rokan, p tioman	feature:1734910:12000	Gunung Rokam (Rokan) on Pulau Tioman not in gazetteer; extent covers the island.
+pulau tioman gunong rokam	feature:1734910:12000	Gunung Rokam (Rokan) on Pulau Tioman not in gazetteer; extent covers the island.
+tanjong ruit, pulau tioman	feature:1734950:1000	Tanjung Ruit, Pulau Tioman (Tioman is in Pahang; GADM assigns it to Mersing, Johor).
+\"roadside,bukit ketri,perlis\"	feature:1736277:2000	Bukit Ketri = Bukit Keteri, Perlis.
+prince of wales island	feature:1735107:15000	Prince of Wales Island = Penang Island; extent covers the whole island.
+pulau penang	feature:1735107:15000	Penang Island; extent covers the whole island.
+4th division, kelabit highlands. buffalo grazed/shrubby area around pa dalih	feature:1737824:30000	Kelabit Highlands, centred on Bario; Pa Dalih not in gazetteer.
+[government hill] kurz	feature:1779851:1500	Government Hill, Penang.
+division: 4; kelabit highlands, buffalo grazed/shrubby area around pa dalih	feature:1737824:30000	Kelabit Highlands, centred on Bario; Pa Dalih not in gazetteer.
+malaya: penang hill forest reserve, penang. on the edge of the forest along a road	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+near ridge, penang hill, malaya	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+penang hill	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+penang hill forest reserve	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+penang hill forest reserve, penang; on the edge of the forest along a road	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+tunnel road, penang hill	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+tunnel road, penang hill, penang	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve.
+ins. penang	feature:1735107:15000	Insula Penang = Penang Island; extent covers the whole island.
+penang; [kubang vlu]	unit:MYS.11_1	Penang; Kubang Vlu not found.
+penang; govt. hills	feature:1779851:1500	Govt. Hills = Government Hill, Penang.
+perak. penang	none	Perak and Penang both named; conflicting.
+province wellesley. tasek glugor	feature:1735093	Tasek Glugor, Province Wellesley.
+sorinsim, marak-parak; district kota merudu	feature:1767064:3000	Marak-Parak = Kampung Maiak Parak, Kota Marudu; Sorinsim not in gazetteer.
+district kunak. hs. madai	feature:1733598:5000	H.S. Madai (Madai forest reserve) around Madai Caves, Kunak; extent estimated.
+hs. madai; district kunak	feature:1733598:5000	H.S. Madai (Madai forest reserve) around Madai Caves, Kunak; extent estimated.
+pulan bohayan; district kunak	feature:1733618:2000	Pulau Bohayan, Kunak.
+sabah. pulau bohayan. district kunak	feature:1733618:2000	Pulau Bohayan, Kunak.
+tengkayu water fall. sabah timbers co. mostyn district	feature:1754330:8000	Mostyn = Mostyn Estate, Kunak; Tengkayu waterfall not in gazetteer.
+borneo. lahad datu district: gunung silam, just below telecom tower	feature:1733607:1000	Gunung Silam, just below the telecom tower near the summit.
+borneo; lahad datu district: gunung silam, just below telecom tower	feature:1733607:1000	Gunung Silam, just below the telecom tower near the summit.
+bt. silam, sabah	feature:1733607:3000	Bukit Silam = Mount Silam, Lahad Datu.
+bt.silam, lahad datu	feature:1733607:3000	Bukit Silam = Mount Silam, Lahad Datu.
+bukit silam; district lahad datu	feature:1733607:3000	Bukit Silam = Mount Silam, Lahad Datu.
+disrtict lahad datu. salimpad island	unit:MYS.13.11_1	Salimpad Island not in gazetteer; Lahad Datu district.
+district lahad datu. silam mile 1	feature:1733606:3000	Silam, mile 1.
+district lahad datu; pulau sakar leek magdlang	feature:1733605:3000	Pulau Sakar, Lahad Datu; Leek Magdlang not found.
+district: lahad datu, bukit silam	feature:1733607:3000	Bukit Silam = Mount Silam, Lahad Datu.
+gunung silam, just below telecom tower	feature:1733607:1000	Gunung Silam, just below the telecom tower near the summit.
+jalan pegalan	unit:MYS.13.21_1	Jalan Pegalan not in gazetteer; other labels in this set place it in Tambunan.
+mt. silan; district lahad datu	feature:1733607:3000	Mt. Silan / Silam = Mount Silam, Lahad Datu.
+north borneo; district lahad; silam	feature:1733607:3000	Mt. Silan / Silam = Mount Silam, Lahad Datu.
+plants of borneo. lahad datu district: gunung silam, just belwo telecom tower	feature:1733607:1000	Gunung Silam, just below the telecom tower near the summit.
+\"roadside,bukit ketri,perlis\"	feature:1736277:2000	Bukit Ketri = Bukit Keteri, Perlis.
+pulan sakal (lahad datu) f. d	feature:1733605:3000	Pulan Sakal taken as Pulau Sakar, Lahad Datu.
+pulan sakal (lahad datu) f.d. borneo	feature:1733605:3000	Pulan Sakal taken as Pulau Sakar, Lahad Datu.
+pulan sakal (lahad datu) f.d.; island	feature:1733605:3000	Pulan Sakal taken as Pulau Sakar, Lahad Datu.
+silam mile 1	feature:1733606:3000	Silam, mile 1.
+silam, lahaddatu	feature:1733607:3000	Silam, Lahad Datu: Mount Silam.
+ulu segama; bt. silam	unit:MYS.13.11_1	Ulu Segama and Bukit Silam are about 50 km apart; Lahad Datu district.
+arul linalang near foot of apo duat, kelabit highland, baram district, 4th div	feature:1737824:30000	Arul Linalang and Apo Duat not in gazetteer; Kelabit Highlands, centred on Bario.
+arul linalang. near foot of apo duat, kelabit highland, baram dist., 4th div	feature:1737824:30000	Arul Linalang and Apo Duat not in gazetteer; Kelabit Highlands, centred on Bario.
+km 55 jalan nabawan/sepulut. ulu sungai nabawan	unit:MYS.13.12_1	Km 55 on the Nabawan-Sepulot road; road and starting point not in gazetteer, so Nabawan district.
+km 55 jalan nabawan/sepulut. ulu sungai nabawan; district nabawan	unit:MYS.13.12_1	Km 55 on the Nabawan-Sepulot road; road and starting point not in gazetteer, so Nabawan district.
+km 55 jalan nabawan/sepulut. ulu; sungai nabawan; district nabawan	unit:MYS.13.12_1	Km 55 on the Nabawan-Sepulot road; road and starting point not in gazetteer, so Nabawan district.
+mile 8 road to pensiangan	unit:MYS.13.12_1	Mile 8 on the road to Pensiangan; starting point not stated, so Nabawan (Pensiangan) district.
+pisgon. district pensiangan. riverside	unit:MYS.13.12_1	Pisgon not in gazetteer; Pensiangan district is now Nabawan district in GADM.
+pisgon; district pensiangan	unit:MYS.13.12_1	Pisgon not in gazetteer; Pensiangan district is now Nabawan district in GADM.
+[hs]. mandahan; district bongawan	feature:1733365:4000	H.S. Mandahan (Mandahan forest reserve), Bongawan.
+bangawan f.r.,sabah	feature:1733366:5000	Bangawan F.R. taken as the forest reserve at Bongawan; extent estimated.
+beside landasan keretapi, mandahan, papar	feature:1733365:2000	Beside the railway at Mandahan, Papar.
+beside landasan keretapi, mandahan; district papar	feature:1733365:2000	Beside the railway at Mandahan, Papar.
+forest dist. kimanis	feature:1733363:5000	Kimanis forest district; extent estimated.
+forest dit. sabah, kimanis	feature:1733363:5000	Kimanis forest district; extent estimated.
+hs. mandahan, bongawan	feature:1733365:4000	H.S. Mandahan (Mandahan forest reserve), Papar.
+hs. mandahan, papar	feature:1733365:4000	H.S. Mandahan (Mandahan forest reserve), Papar.
+hs. mandahan; district papar	feature:1733365:4000	H.S. Mandahan (Mandahan forest reserve), Papar.
+kawasan hutan mandahan; district papar	feature:1733365:4000	H.S. Mandahan (Mandahan forest reserve), Papar.
+menadahan/bengawan; district papar	feature:1733365:4000	Menadahan/Mendahan taken as Mandahan; Bengawan as Bongawan.
+mendahan, bengawan. papar	feature:1733365:4000	Menadahan/Mendahan taken as Mandahan; Bengawan as Bongawan.
+north boreno; district papar; kawang f.r	feature:1733452:5000	Kawang F.R., Papar; extent estimated.
+north borneo; bangawan f.r. sabah f.d	feature:1733366:5000	Bangawan F.R. taken as the forest reserve at Bongawan; extent estimated.
+vjr malawaring kimanis. papar	feature:1733363:5000	VJR Malawaring at Kimanis; reserve not in gazetteer.
+vjr malawaring kimanis; district papar	feature:1733363:5000	VJR Malawaring at Kimanis; reserve not in gazetteer.
+flora of sabah. kepayan. district kaala penyu	unit:MYS.13.8_1	Kepayan (forest reserve) in Kuala Penyu district; the gazetteer's Kepayan is a different place in Penampang.
+forest opposite kg. dungkahang; district penampang	feature:7769362	Forest opposite Kampung Dungkahang, Penampang.
+penampang. uluu kg. kituau. river bank	feature:1768212:3000	Ulu Kampung Kituau, Penampang.
+about 1/2 mile south-east of kampong bawing on bengkoka peninsula	offset:1756202:805:135:2000	1/2 mile SE of Kampung Bawing, Bengkoka Peninsula.
+bengkoka; near creek	feature:7416319:15000	Bengkoka (peninsula); extent covers most of it.
+along east mesilau river, near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+along the japanese trail wond river.; district ranau	unit:MYS.13.17_1	Japanese trail, Wonod river not in gazetteer; Ranau district.
+batu 7 jln. mamut, ranau	unit:MYS.13.17_1	Batu 7 Jalan Mamut (mile 7 of the Mamut road); road not in gazetteer, so Ranau district.
+batu 7 jln. mamut; district ranau	unit:MYS.13.17_1	Batu 7 Jalan Mamut (mile 7 of the Mamut road); road not in gazetteer, so Ranau district.
+boreno; mesilau camp	feature:10227207:5000	Mesilau camp, on the Mesilau River (camp not in gazetteer).
+borneo, malaysia, sabah, ranau district: along east mesilau river, near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+borneo; kampung takutan. kawasan perkampungan	feature:1763637:6000	Kampung Takutan; two gazetteer entries 5.7 km apart, extent covers both.
+borneo; ranau district, kampung bundu tuhan. tararamas, kampung gondohon	feature:1733404:3000	Kampung Bundu Tuhan; Tararamas and Kampung Gondohon not in gazetteer.
+borneo; ranau district. kampung nalumad. 5 batu dari kg. nalumad	feature:1766731:10000	5 batu (miles) from Kampung Nalumad, direction not given.
+borneo; ranau district. kampung takutan	feature:1763637:6000	Kampung Takutan; two gazetteer entries 5.7 km apart, extent covers both.
+borneo; ranau district. kampung takutan. in village area	feature:1763637:6000	Kampung Takutan; two gazetteer entries 5.7 km apart, extent covers both.
+borneo; ranau district. kampung takutan. tepi jalan	feature:1763637:6000	Kampung Takutan; two gazetteer entries 5.7 km apart, extent covers both.
+borneo; ranau district: along east mesilau river, near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+borneo; ranau district: east mesilau river near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+bt.ampuan, ranau	unit:MYS.13.17_1	Hill not in gazetteer; Ranau district.
+bt.kinakubankan, ranau	unit:MYS.13.17_1	Hill not in gazetteer; Ranau district.
+bt.kulong, ranau	unit:MYS.13.17_1	Hill not in gazetteer; Ranau district.
+bukit ampuan; district ranau	unit:MYS.13.17_1	Hill not in gazetteer; Ranau district.
+bukit kulong; district ranau	unit:MYS.13.17_1	Hill not in gazetteer; Ranau district.
+district ranau; mt. tambuyokan summit area	feature:1736629:1500	Mt. Tambuyokan = Mount Tambuyukon, summit area; the label's Ranau district does not match GADM (Kota Belud).
+district: ranau; bukit kinakubangan	unit:MYS.13.17_1	Bukit Kinakubangan not in gazetteer; Ranau district.
+east mesilau river near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+flora of sabah. hs. tramadi. distict ranau. hill side hight undergrowth	unit:MYS.13.17_1	H.S. Tramadi not in gazetteer; Ranau district.
+kampung nabutan; district ranau	feature:1733499	Kampung Nabutan, Ranau.
+kampung takutan; district ranau; along trail to kampung perangchangan	feature:1763637:6000	Kampung Takutan; two gazetteer entries 5.7 km apart, extent covers both; Kampung Perangchangan not in gazetteer.
+kb/ranau old road mile 48; district ranau	unit:MYS.13.17_1	Mile 48 on the old Kota Belud-Ranau road; road not in gazetteer, so Ranau district.
+kenipir; district ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+kg. kokob; district ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+kg.takutan, ranau	feature:1763637:6000	Kampung Takutan; two gazetteer entries 5.7 km apart, extent covers both.
+kigiyuk, ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+kigiyuk; district ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+kinorotuan. ranau. roadside	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+kipolupu; district ranau; hillside	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+masilau; district ranau	feature:10227207:5000	Mesilau, on the Mesilau River (Mesilau camp, cave and trail not in gazetteer).
+mesilau camp, sabah	feature:10227207:5000	Mesilau, on the Mesilau River (Mesilau camp, cave and trail not in gazetteer).
+mesilau cave	feature:10227207:5000	Mesilau, on the Mesilau River (Mesilau camp, cave and trail not in gazetteer).
+mesilau trail k. n. p	feature:10227207:5000	Mesilau, on the Mesilau River (Mesilau camp, cave and trail not in gazetteer).
+mesilau trail, kinabalu national park; district ranau	feature:10227207:5000	Mesilau, on the Mesilau River (Mesilau camp, cave and trail not in gazetteer).
+mesilau, ranau	feature:10227207:5000	Mesilau, on the Mesilau River (Mesilau camp, cave and trail not in gazetteer).
+mt. tambuyokan summit area.,ranau	feature:1736629:1500	Mt. Tambuyokan = Mount Tambuyukon, summit area; the label's Ranau district does not match GADM (Kota Belud).
+narawang; district ranau; side of sg, morali	feature:1764351:3000	Narawang = Kampung Silad (alternate name); Sungai Morali not in gazetteer.
+nipolupu, ranau	unit:MYS.13.17_1	Place not in gazetteer; Ranau district.
+north borneo, ranau, bukit kinakumbangan	unit:MYS.13.17_1	Place not in gazetteer; Ranau district.
+paka; district ranau; hillside	feature:8307412:2000	Paka hillside taken as Paka (MT), Ranau.
+parancangan; district ranau	unit:MYS.13.17_1	Perancangan not in gazetteer; Ranau district.
+peransangan, ranau	unit:MYS.13.17_1	Perancangan not in gazetteer; Ranau district.
+pinosuk plateau	feature:1750088:4000	Pinosuk Plateau.
+pinosuk, ranau	feature:1750088:4000	Pinosuk Plateau.
+pinousuk; district ranau	feature:1750088:4000	Pinosuk Plateau.
+plants of borneo, malaysia. sabah. ranau district: east mesilau river near mesilau cave. opening in oak-laurel forest. old landslide area with ultramafic geology	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+ranau district: along east mesilau river, near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+ranau district: east mesilau river near mesilau cave	feature:10227207:5000	East Mesilau River near Mesilau Cave (cave not in gazetteer).
+rb/ranau old road mile 48, ranau	unit:MYS.13.17_1	Mile 48 on the old Kota Belud-Ranau road; road not in gazetteer, so Ranau district.
+sungai marakau; district ranau	feature:7771833:5000	Sungai Marakau, located by the Marakau trig point.
+sungei marakau. district ranau	feature:7771833:5000	Sungai Marakau, located by the Marakau trig point.
+timbua, ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+timbua; district ranau; roadside	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+tompurungon, ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+tompurungon; district ranau	unit:MYS.13.17_1	Village not in gazetteer; Ranau district.
+kabili -sepilok f.r., n.borneo	feature:1734004:5000	Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+kabili-sepilok f. r	feature:1734004:5000	Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+kabili-sepilok f.r	feature:1734004:5000	Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+kabili-sepilok f.r. borneo	feature:1734004:5000	Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+n.b.t. co. land, kabili	feature:8307481:3000	N.B.T. Co. land at Kabili.
+north borneo, kabili-sepilok f.r	feature:1734004:5000	Kabili-Sepilok Forest Reserve; extent estimated from the reserve's size.
+lihak, simporna	unit:MYS.13.19_1	Lihak not in gazetteer; Simporna = Semporna district.
+north borneo; pulan gaya; hill	unit:MYS.13_1	Pulau Gaya: two islands of this name in Sabah (Kota Kinabalu and Semporna); state only.
+sabah. district semperna. pababag f. res, semporna	unit:MYS.13.19_1	Pababag forest reserve not in gazetteer; Semporna district.
+[jambu, membakut]	feature:1733876:5000	Membakut; Jambu not found there.
+beside roads binsolok; district membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+beside roads binsulok, membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+binsulok f.r., membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+binsulok forest area; district membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+f. res. binsulok. district membakut. lowland	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+f.r. binsulok; district membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+flora of sabah. h.s. sianggau. district weston	unit:MYS.13.1_1	H.S. Sianggau not in gazetteer; Weston is in Beaufort district.
+flora of sabah. kewasan hutan binsulok. disrict membakut. lowland	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+flora of sabah. mile 56, forest selagon. district beaufort	unit:MYS.13.1_1	Mile 56, forest Selagon; road and forest not in gazetteer, so Beaufort district.
+fr. binsuluk. membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+h.s. binsulok, membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+kg. binsulok f.r., membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+kg. binsulok foreast reserve; district membakut	feature:1733374:5000	Binsulok forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+kuala membakut, membakut	feature:1755221:1500	Kuala Membakut.
+kuala membakut; district membakut	feature:1755221:1500	Kuala Membakut.
+lumat; district beaufort	feature:1733875:2000	Lumat, Beaufort.
+mile 56, forest selagon; district beaufort	unit:MYS.13.1_1	Mile 56, forest Selagon; road and forest not in gazetteer, so Beaufort district.
+ulu district membakut. hill	feature:1734254:8000	Ulu Membakut, located by its trig point; extent covers the upper river.
+ulu membakut; district membakut	feature:1734254:8000	Ulu Membakut, located by its trig point; extent covers the upper river.
+7/8 miles upriver on abpa matang from long pasia	feature:1733756:3500	7/8 mile upriver from Long Pasia; river (Abpa Matang) not in gazetteer.
+g. lumaku	feature:1734126:3000	G. Lumaku = Mount Lumaku.
+ridge, east of meligan f. res, sipitang, ulu meligan	feature:1738380:6000	Ridge east of Meligan forest reserve, Ulu Meligan (Ulu Maligan).
+sipitang, f.r. mile 5	feature:1733868:9000	Sipitang forest reserve at mile 5; direction not given.
+sabah, above kg. kiawayan, district tambunan	feature:1733471:3000	Above Kampung Kiawayan, Tambunan.
+sg.mawa, tambunan	unit:MYS.13.21_1	Sungai Mawa: no stream of this name in Sabah in the gazetteer; Tambunan district.
+sungai mawa; district tambunan	unit:MYS.13.21_1	Sungai Mawa: no stream of this name in Sabah in the gazetteer; Tambunan district.
+susuron, tambunan; top of hill	unit:MYS.13.21_1	Susuron not in gazetteer; Tambunan district.
+bukit gemuk, district tawau	unit:MYS.13.22_1	Bukit Gemuk not in gazetteer; Tawau district.
+bukit gemuk; district tawau	unit:MYS.13.22_1	Bukit Gemuk not in gazetteer; Tawau district.
+mile 9 apas rd., tawau	offset:1734199:14484:85:1000	Mile 9 on the Apas road from Tawau, towards Kampung Apas; road distance taken as straight line.
+mile 9 apas road; district tawau	offset:1734199:14484:85:1000	Mile 9 on the Apas road from Tawau, towards Kampung Apas; road distance taken as straight line.
+nbt camp luasong, mile 36.5 imbak rd., tawau	feature:1733565:3000	NBT camp at Luasong (mile 36.5 Imbak road).
+north boreno; district tawau; mile 15, quoin hill road	feature:7064138:5000	Mile 15, Quoin Hill road, Tawau; the gazetteer point for the road is used.
+tawao, elphinstone province	feature:1734199:8000	Tawao = Tawau; Elphinstone Province was the British North Borneo province around Tawau.
+tawao, elphinstone province, british north borneo	feature:1734199:8000	Tawao = Tawau; Elphinstone Province was the British North Borneo province around Tawau.
+tawao[tawau]; elphinstone province, british north borneo[sabah, malaysia]	feature:1734199:8000	Tawao = Tawau; Elphinstone Province was the British North Borneo province around Tawau.
+tawau, elphinstone prov., br.n.borneo	feature:1734199:8000	Tawao = Tawau; Elphinstone Province was the British North Borneo province around Tawau.
+district tenom. tambaon hill, tomani tenom	feature:1734136:5000	Tambaon Hill near Tomani, Tenom; hill not in gazetteer.
+district tenom; jalan ulu, tomani	feature:1738290:3000	Jalan Ulu Tomani, Tenom.
+mendalom, baru west, tenom	unit:MYS.13.23_1	Mendalom (Hutan Simpan Mendalom) not in gazetteer; Tenom district.
+mendalom, baru west.; district tenom	unit:MYS.13.23_1	Mendalom (Hutan Simpan Mendalom) not in gazetteer; Tenom district.
+sabah. district tenom. jalan ulu, tomani	feature:1738290:3000	Jalan Ulu Tomani, Tenom.
+sg. lungkuting. k. tomani	feature:1734136:5000	K. Tomani (Kuala Tomani) taken as Tomani; Sungai Lungkuting not in gazetteer.
+sg. lungkuting; k. tomani. tenom district	feature:1734136:5000	K. Tomani (Kuala Tomani) taken as Tomani; Sungai Lungkuting not in gazetteer.
+tambaon hill, tomani tenom	feature:1734136:5000	Tambaon Hill near Tomani, Tenom; hill not in gazetteer.
+nabalu, tuaran	unit:MYS.13.25_1	Nabalu not in gazetteer; the label's district (Tuaran) is used.
+nabalu; district tuaran; roadside	unit:MYS.13.25_1	Nabalu not in gazetteer; the label's district (Tuaran) is used.
+along the japanese trail wonod river	feature:1733559:5000	Japanese trail along the Wonod river, at Wonod.
+bidu-bidu f res, district beluran	feature:1779020:6000	Bidu-Bidu forest reserve, located by the Bidu Bidu Hills.
+bidu-bidu f res; district beluran	feature:1779020:6000	Bidu-Bidu forest reserve, located by the Bidu Bidu Hills.
+borneo; beluran, tawai fr	feature:1733561:8000	Tawai forest reserve, Beluran; extent covers the reserve.
+borneo; telupid, ruku-ruku fr	feature:1733560:10000	Ruku-Ruku forest reserve near Telupid; not in gazetteer.
+bt. tawal, forest reserve	feature:1733561:8000	Bt. Tawal taken as Bukit Tawai (Tawai forest reserve).
+bt.tangkunan, along t.v. station road. telupid	feature:1741695:3000	Bukit Tangkunan, along the TV station road, Telupid.
+bukit tangkunan, along t.v. station road; district telupid.; along the way to bt, tangkunan	feature:1741695:3000	Bukit Tangkunan, along the TV station road, Telupid.
+flora of borneo. malaysia, sabah, telupid, ruku-ruku fr	feature:1733560:10000	Ruku-Ruku forest reserve near Telupid; not in gazetteer.
+logging trail to bukit talibu, taiwan forest reserve	feature:1742045:4000	Logging trail to Bukit Talibu; Taiwan forest reserve not in gazetteer.
+ruku-ruku f. res; district telupid	feature:1733560:10000	Ruku-Ruku forest reserve near Telupid; not in gazetteer.
+sabah, labuk&sugat, bt. tangkunan, mile 86, labuk rd	feature:1741695:3000	Bukit Tangkunan at mile 86 of the Labuk road.
+sabah. ruku-ruku f. res. district telupid	feature:1733560:10000	Ruku-Ruku forest reserve near Telupid; not in gazetteer.
+sg. keramuak; district telupid; riverside	unit:MYS.13.2_1	Sungai Keramuak not in gazetteer; Telupid is in Beluran district.
+sg. padau madau nangoh; district beluran	feature:1752960:10000	Sungai Padau Madau; Nangoh not in gazetteer; extent covers the river.
+sg. padau madau, namgoh	feature:1752960:10000	Sungai Padau Madau; Nangoh not in gazetteer; extent covers the river.
+sg. ruku-ruku; district telupid	feature:1733560:10000	Sungai Ruku-Ruku near Telupid; not in gazetteer.
+sg.padau madau, nangoh, beluran	feature:1752960:10000	Sungai Padau Madau; Nangoh not in gazetteer; extent covers the river.
+sg.ruku-ruku, telupid	feature:1733560:10000	Sungai Ruku-Ruku near Telupid; not in gazetteer.
+sungai ruku-ruku; district telupid	feature:1733560:10000	Sungai Ruku-Ruku near Telupid; not in gazetteer.
+sungai ruku-ruku; district telupid.; river side of sungai ruku-ruku	feature:1733560:10000	Sungai Ruku-Ruku near Telupid; not in gazetteer.
+sungkup forest reserve	none	Sungkup forest reserve not in gazetteer; no state given.
+tawai forest reserve	feature:1733561:8000	Tawai forest reserve, Beluran; extent covers the reserve.
+tawai forest reserve, sungai ruku-ruku	feature:1733561:8000	Tawai forest reserve, Beluran; extent covers the reserve.
+ulu tungod f.r., meliau; district beluran	feature:1733542:10000	Ulu Tungod forest reserve at Meliau; reserve not in gazetteer.
+1/2 mile of kg. tulid, keningau	feature:1734101:2800	Half a mile from Kampung Tulid, direction not given.
+half a mile of kg. tulid	feature:1734101:2800	Half a mile from Kampung Tulid, direction not given.
+jalan batu 2 1/4 sook, keningau. sabah	feature:1734110:6000	Mile 2.25-2.75 on the Sook road; road not in gazetteer.
+jalan batu 2¾ sook; district keningau	feature:1734110:6000	Mile 2.25-2.75 on the Sook road; road not in gazetteer.
+kampung kabatang baru. tulid; district keningau	feature:1734087:2000	Kampung Kabatang Baru, Tulid, Keningau.
+kempung kuangeh. keningau. udulasting	unit:MYS.13.3_1	Kampung Kuangeh and Udulasting not in gazetteer; Keningau district.
+n. of delayan, tulid, keningau	feature:7783152:4000	North of Delayan, Tulid, Keningau.
+north borneo; biah mile 4, sapilot bridle path, keningau for. dis	feature:1734082:8000	Biah, mile 4 on the Sapulot bridle path, Keningau.
+north of delayan, tulid; district keningau	feature:7783152:4000	North of Delayan, Tulid, Keningau.
+sook palin; district keningau	feature:1734086:8000	Sook Plain, Keningau (Sook Plain forest reserve).
+sook plain, keningau	feature:1734086:8000	Sook Plain, Keningau (Sook Plain forest reserve).
+ulu sg.karamatoi, keningau	feature:1734109:8000	Ulu Sungai Karamatoi; extent covers the upper river.
+ulu sungai karamatoi; district keningau	feature:1734109:8000	Ulu Sungai Karamatoi; extent covers the upper river.
+2 miles n. of kinabatangan river at bukit garam (1 mile e. of lamag), b. b. t. co., concession	feature:8301116:3000	Bukit Garam, 1 mile E of Lamag and 2 miles N of the Kinabatangan river.
+ganduman f. res., tambisan	feature:1733988:10000	Ganduman forest reserve near Tambisan; reserve not in gazetteer.
+b.n.borneo, mt.kinabalu, penaturan r	feature:1736632:12000	Penaturan River on Mount Kinabalu; not in gazetteer.
+b.n.borneo, mt.kinabalu, penibukan	feature:1736632:12000	Penibukan, Mount Kinabalu; not in gazetteer.
+b.n.borneo, mt.kinabalu,marai parai	feature:1736632:12000	Marai Parai, Mount Kinabalu; not in gazetteer.
+borneo; kampung melangkap tomis, 1 km dari melangkap tomis	feature:1767157:3000	Melangkap Tomis = Kampong Malangkap Tamis, Kota Belud; 1 km from the village.
+borneo; kampung melangkap tomis. 100 meter dari balai raya melangkap tomis	feature:1767157:2000	Melangkap Tomis = Kampong Malangkap Tamis, Kota Belud.
+borneo; kampung melangkap tomis. 5 rantai dari balai raya melangkap tomis	feature:1767157:2000	Melangkap Tomis = Kampong Malangkap Tamis, Kota Belud.
+borneo; kampung melangkap tomis. kawasan kampung melangkap tomis	feature:1767157:2000	Melangkap Tomis = Kampong Malangkap Tamis, Kota Belud.
+borneo; kampung melangkap tomis. sekitar melangkap tomis	feature:1767157:2000	Melangkap Tomis = Kampong Malangkap Tamis, Kota Belud.
+borneo; kota belud district. kampung kiau nuluh	feature:1736704:3000	Kampung Kiau Nuluh, part of Kampung Kiau, Kota Belud.
+district kota felud. kaung	feature:1736703:2000	Kaung, Kota Belud (Felud = Belud).
+mount kinabalu; marai parai	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+mount kinabalu; penibukan	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+mt kinabalu, sabah: pig hill	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+mt. kinabalu, sabah. bembangan river	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+mt. kinabalu, sabah. pig hill	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+mt. kinabalu; bembangan river	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+mt. kinabalu; pig hill	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+pig hill on e side of mt. kinabalu	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+pig hill, mt.kinabalu, sabah	feature:1736632:12000	Site on Mount Kinabalu not in gazetteer (Marai Parai, Penibukan, Pig Hill, Bembangan River); extent covers the mountain.
+borneo. kota kinabalu district: bukit padang, eroded hills and gullies by ukms temporary campus	feature:1753024:2000	Bukit Padang, Kota Kinabalu (UKMS temporary campus).
+borneo; kota kinabalu district: bukit padang, eroded hills and gullies by ukms temporary campus	feature:1753024:2000	Bukit Padang, Kota Kinabalu (UKMS temporary campus).
+british north boreno; jesselton	feature:1733432:8000	Jesselton = Kota Kinabalu.
+bukit padang, eroded hills and gullies by ukms temporary campus	feature:1753024:2000	Bukit Padang, Kota Kinabalu (UKMS temporary campus).
+bukit padang. jesselton district	feature:1753024:2000	Bukit Padang, Jesselton (Kota Kinabalu) district.
+district jesselton; bukit padang	feature:1753024:2000	Bukit Padang, Jesselton (Kota Kinabalu) district.
+jesselton	feature:1733432:8000	Jesselton = Kota Kinabalu.
+jesselton. bukit padeng	feature:1753024:2000	Bukit Padeng taken as Bukit Padang, Jesselton (Kota Kinabalu).
+north boreno; district jesselton; bukit padang	feature:1753024:2000	Bukit Padang, Jesselton (Kota Kinabalu) district.
+north borneo; jesselton	feature:1733432:8000	Jesselton = Kota Kinabalu.
+plants of borneo. malaysia. sabah. kota kinabalu district: bukit padang, eroded hills and gullies by ukms temporary campus	feature:1753024:2000	Bukit Padang, Kota Kinabalu (UKMS temporary campus).
+borneo; kota marudu distr. [kg. serinsim; tulur tepijalaw]	unit:MYS.13.7_1	Kampung Serinsim/Sorinsim not in gazetteer; Kota Marudu district.
+borneo; kota marudu district kampung sorinsim	unit:MYS.13.7_1	Kampung Serinsim/Sorinsim not in gazetteer; Kota Marudu district.
+borneo; kota marudu district. kampung monggis.2 batu dari pusat kampung monggis utara	unit:MYS.13.7_1	Kampung Monggis not in gazetteer; Kota Marudu district.
+borneo; kota marudu district. kampung serinsim	unit:MYS.13.7_1	Kampung Serinsim/Sorinsim not in gazetteer; Kota Marudu district.
+borneo; kota marudu district. kampung sorinsim	unit:MYS.13.7_1	Kampung Serinsim/Sorinsim not in gazetteer; Kota Marudu district.
+kampung marak parak. kota merudu	feature:1767064:3000	Marak Parak = Kampung Maiak Parak, Kota Marudu.
+kampung marak parak; district kota merudu; side of cleared area ± 40 m from river side	feature:1767064:3000	Marak Parak = Kampung Maiak Parak, Kota Marudu.
+kg.marak parak, kota merudu	feature:1767064:3000	Marak Parak = Kampung Maiak Parak, Kota Marudu.
+kuala binsuluk, kuala penyu	unit:MYS.13.8_1	Kuala Binsuluk not in gazetteer; Kuala Penyu district.
+kuala binsuluk; district kuala penyu	unit:MYS.13.8_1	Kuala Binsuluk not in gazetteer; Kuala Penyu district.
+banggi, southeast of banggi hill	feature:1736428:18000	Banggi island; Banggi Hill not in gazetteer; extent covers the island.
+banguey island	feature:1736428:18000	Banguey Island = Pulau Banggi; extent covers the island.
+flora of sabah. banggi, southeast of banggi hill	feature:1736428:18000	Banggi island; Banggi Hill not in gazetteer; extent covers the island.
+forest dist. marudu, kudat. kitaku f.r	unit:MYS.13.9_1	Kitaku forest reserve not in gazetteer; Kudat district (Marudu forest district).
+forest dist. marudu, kudat. kitaky f. r	unit:MYS.13.9_1	Kitaku forest reserve not in gazetteer; Kudat district (Marudu forest district).
+mamang banggi island	feature:1736428:18000	Mamang, Banggi island; Mamang not in gazetteer; extent covers the island.
+north boreno; district kudat; bak bak kudat	feature:7603913:4000	Bak Bak, Kudat.
+north boreno; district kudat; lagatan	unit:MYS.13.9_1	Place not in gazetteer; Kudat district.
+north borneo; landong ayang, kudat	unit:MYS.13.9_1	Place not in gazetteer; Kudat district.
+sabah; banggi southeast of banggi hill	feature:1736428:18000	Banggi island; Banggi Hill not in gazetteer; extent covers the island.
+1/2 mile se of kg. bawing on bengkoka peninsula, kudat. sabah	offset:1756202:805:135:2000	1/2 mile SE of Kampung Bawing, Bengkoka Peninsula.
+3 mile se of kg. bawing, kudat. sabah	offset:1756202:4828:135:2000	3 miles SE of Kampung Bawing, Bengkoka Peninsula.
+about 3 miles south-eat of kampong bawing.; district kudat	offset:1756202:4828:135:2000	3 miles SE of Kampung Bawing, Bengkoka Peninsula.
+about ½ mile south-east of kampong bawing on bengkoka peninsula; district kudat	offset:1756202:805:135:2000	1/2 mile SE of Kampung Bawing, Bengkoka Peninsula.
+above pegalan river, kg. nambayan. district tambunan	feature:1733470:3000	Above the Pegalan river at Kampung Nambayan, Tambunan.
+along the japanese trail wonod r., ranau	feature:1733559:5000	Japanese trail along the Wonod river, at Wonod.
+bangawan, mempakul	feature:1733774:5000	Bangawan (Bongawan) at Mempakul.
+biah mile 4, sepulot- bridle path. keningau, sandakan	feature:1734082:8000	Biah, mile 4 on the Sepulot bridle path, Keningau.
+boreno; ranau district. kampung poring. berhampiran kebun	feature:9478867:3000	Kampung Poring, Ranau.
+borneo 4; beluran, bkt. kuamas fr; along the tsh road, towards safoda	feature:1759488:4000	Bukit Kuamas forest reserve, along the TSH road towards Safoda.
+borneo. malaysia. sabah. ranau district: pinosuk plateau, mt. kinabalu golf course site, east bank of east mesilau river	feature:1750088:4000	Pinosuk Plateau, Mount Kinabalu golf course site.
+borneo. ranau district: ranau-tambunan road, 2 km e of ranau-tambunan district boundary. crocker or trusmadi formation	unit:MYS.13.17_1	2 km E of the Ranau-Tambunan district boundary on the Ranau-Tambunan road; the crossing point is not in the gazetteer, so Ranau district.
+borneo; kampung marak-parak. jalan ke bundu kulu	feature:1767064:3000	Kampung Maiak Parak, on the road to Bundu Kulu.
+borneo; kota marudu district. kampung marak parak. palu teragang, gensorob	feature:1767064:3000	Kampung Maiak Parak, Kota Marudu; Palu Teragang and Gensorob not in gazetteer.
+borneo; ranau district kampung poring. ladang lembu	feature:9478867:3000	Kampung Poring, Ranau.
+borneo; ranau district. kampung poring	feature:9478867:3000	Kampung Poring, Ranau.
+borneo; ranau district. kampung poring. 200 m dari sungai besar	feature:9478867:3000	Kampung Poring, Ranau.
+borneo; ranau district: pinosuk plateau, mt. kinabalu golf course site, east bank of east mesilau river	feature:1750088:4000	Pinosuk Plateau, Mount Kinabalu golf course site.
+borneo; ranau district: ranau - tambunan road, 2 km e of ranau - tambunan district boundary	unit:MYS.13.17_1	2 km E of the Ranau-Tambunan district boundary on the Ranau-Tambunan road; the crossing point is not in the gazetteer, so Ranau district.
+borneo; ranau district: ranau-tambunan road, 2 km e of ranau-tambunan district boundary	unit:MYS.13.17_1	2 km E of the Ranau-Tambunan district boundary on the Ranau-Tambunan road; the crossing point is not in the gazetteer, so Ranau district.
+british north borneo; palambanjan	unit:MYS.13_1	British North Borneo = Sabah; Palambanjan not in gazetteer.
+bukit padang. crocker formation	feature:1753024:2000	Bukit Padang, Kota Kinabalu (Crocker formation; other labels in this set name Kota Kinabalu).
+d/ ranau, ulu sg. kun kun +- 10 miles from road junction. telupid	feature:1759119:16000	Ulu Sungai Kun Kun, about 10 miles from a road junction.
+district gaya island; p. gaya f.r	feature:1736685:4000	Pulau Gaya forest reserve, Jesselton (Kota Kinabalu).
+district jesselton; gaya island	feature:1736685:4000	Pulau Gaya forest reserve, Jesselton (Kota Kinabalu).
+district kota belud; kelawat f.r	feature:1768469:5000	Kelawat forest reserve at Kampong Kelawat, Kota Belud.
+district mostyn; pulau timbun mata	feature:1733628:6000	Pulau Timbun Mata (Mostyn district); GADM places it in Semporna.
+district ranau; kinabalu, mesilau near cave	feature:10227207:5000	Mesilau near the cave, Kinabalu (cave not in gazetteer).
+district semporana; native timber, special lic. sg. sipit	feature:1733643:8000	Sungai Sipit, Semporna (Semporana); extent covers the river.
+district: ranau. kinabalu nat park(?). opp. mesilau cave	feature:10227207:5000	Opposite Mesilau Cave, Kinabalu Park (cave not in gazetteer).
+flora of borneo. malaysia, sabah, beluran, tangkunan, tangkunan hill	feature:1741695:3000	Tangkunan Hill = Bukit Tangkunan, Beluran.
+flora of sabah. hutan simpan mandalom. district tenom	feature:1734085:6000	Hutan Simpan Mandalom; GeoNames places it in Keningau, the label in Tenom.
+flora of sabah. kapayan f.res. district kuala penyu	unit:MYS.13.8_1	Kapayan forest reserve, Kuala Penyu; the gazetteer's Kapayan is a different place in Penampang.
+flora of sabah. papar, kimanis-keningau rd., secondary forest along the road	feature:1733363:8000	Kimanis-Keningau road near Kimanis, Papar.
+flora of sabah. pensingan f.res; district pensingan	unit:MYS.13.12_1	Pensiangan forest reserve not in gazetteer; Pensiangan is now Nabawan district in GADM.
+g. tawai, sandakan	feature:1733561:8000	G. Tawai = Tawai (MT); Sandakan residency.
+gaya is. (west), jesselton	feature:1736685:4000	Gaya Island (west), Jesselton = Pulau Gaya, Kota Kinabalu.
+hap seng plantation road to sg. tangkulap, keramuak, telupid	feature:1733901:10000	Road to Sungai Tangkulap (Hap Seng plantation), located by Kampung Tangkulap.
+hap seng plantation road to sg. tangkulap, keramuak; district telupid	feature:1733901:10000	Road to Sungai Tangkulap (Hap Seng plantation), located by Kampung Tangkulap.
+hs. kepayan; district kuala penyu	unit:MYS.13.8_1	Kepayan forest reserve, Kuala Penyu; the gazetteer's Kepayan is a different place in Penampang.
+hs. ulu tungud; district labu sugut	feature:1736611:15000	H.S. Ulu Tungud (Labuk-Sugut), located on the Tungud river; extent covers the reserve.
+hs.kepayan, kuala penyu	unit:MYS.13.8_1	Kepayan forest reserve, Kuala Penyu; the gazetteer's Kepayan is a different place in Penampang.
+hs.ulu tungud, labuk sugut	feature:1736611:15000	H.S. Ulu Tungud (Labuk-Sugut), located on the Tungud river; extent covers the reserve.
+hutan simpan binsuluk; district membakut	feature:1733374:5000	Binsuluk forest reserve at Kampung Binsuluk, Membakut; extent estimated.
+jesselton district. s. end of gaya island forest reserve	feature:1736685:4000	Gaya Island forest reserve, Jesselton = Pulau Gaya, Kota Kinabalu.
+jesselton. gaya is. (west)	feature:1736685:4000	Gaya Island forest reserve, Jesselton = Pulau Gaya, Kota Kinabalu.
+jesselton. s. end of gaya island forest reserve	feature:1736685:4000	Gaya Island forest reserve, Jesselton = Pulau Gaya, Kota Kinabalu.
+kalatuan,sabah	unit:MYS.13_1	Kalatuan not in gazetteer; Sabah.
+kampong brungis, tuaran for. dis. (jesselton w.c.)	unit:MYS.13.25_1	Kampong Brungis not in gazetteer; Tuaran forest district.
+kawang f.r., beaufort	feature:1733452:5000	Kawang forest reserve; GADM places Kawang in Papar, the label in Beaufort.
+kelawat f.r., kota belud	feature:1768469:5000	Kelawat forest reserve at Kampong Kelawat, Kota Belud.
+kelawat f.r., kota belud, n.borneo	feature:1768469:5000	Kelawat forest reserve at Kampong Kelawat, Kota Belud.
+kepayan fr.; district kuala penyu	unit:MYS.13.8_1	Kepayan forest reserve, Kuala Penyu; the gazetteer's Kepayan is a different place in Penampang.
+kepayan; district kuala penyu	unit:MYS.13.8_1	Kepayan forest reserve, Kuala Penyu; the gazetteer's Kepayan is a different place in Penampang.
+kg. nawanon; district ranau	unit:MYS.13.17_1	Kampung Nawanon: the gazetteer's is in Kota Marudu, which does not match the label's Ranau; Ranau district.
+kg. tiulon, nabawan; district keningau	feature:7783185:2000	Kampung Tiulon, Nabawan.
+kg.dingkahang, penampang	feature:7769362	Kg. Dingkahang taken as Kampung Dungkahang, Penampang.
+kg.nawanon, ranau	unit:MYS.13.17_1	Kampung Nawanon: the gazetteer's is in Kota Marudu, which does not match the label's Ranau; Ranau district.
+kg.tiulon, nabawan, keningau	feature:7783185:2000	Kampung Tiulon, Nabawan.
+kinabalu maripari	feature:1736632:12000	Maripari = Marai Parai, Mount Kinabalu; not in gazetteer.
+kinabalu n.p., along sng. w.mesilau. sabah	feature:10227207:5000	Along the West Mesilau river, Kinabalu Park.
+kinabalu, mesilau near cave	feature:10227207:5000	Along the West Mesilau river, Kinabalu Park.
+km 36 jalan nabawan plantation area (sook), keningau	feature:1734110:8000	Km 36 on the Nabawan road, plantation area at Sook.
+km36 jalan nabawan plantation area (sook); district keningau	feature:1734110:8000	Km 36 on the Nabawan road, plantation area at Sook.
+labuk & sugat, bukit tangkunan, mile 86, labuk road	feature:1741695:4000	Bukit Tangkunan at mile 86 of the Labuk road.
+labuk&sugut , along sng.mesilau. foot of mt. tawai, telupid.sabah	feature:1733561:5000	Foot of Mount Tawai, Telupid (along a river named Mesilau, not the one on Kinabalu).
+langsat; district ranau; hillside	unit:MYS.13.17_1	Langsat: the gazetteer's is in Papar, which does not match the label's Ranau; Ranau district.
+malaysia:sabah:hutan simpan mandalom. tenom	feature:1734085:6000	Hutan Simpan Mandalom; GeoNames places it in Keningau, the label in Tenom.
+mesilau cave, mt.kinabalu, sabah	feature:10227207:5000	Mesilau Cave, Mount Kinabalu (cave not in gazetteer).
+mesilau trail, kinabalu n.p., ranau	feature:10227207:5000	Mesilau trail, Kinabalu Park.
+mi 13, lahad datu-tawau rd. base of mt. silam, lahad datu	feature:1733607:4000	Base of Mount Silam at mile 13 of the Lahad Datu-Tawau road.
+microwave station rd., bt. tangkunan, telupid, sandakan	feature:1741695:3000	Microwave station road, Bukit Tangkunan, Telupid.
+microwave station road, bt. tangkunan, telupid; district sandakan	feature:1741695:3000	Microwave station road, Bukit Tangkunan, Telupid.
+mile 13, lahad datu - tawau road, base of mt. silam	feature:1733607:4000	Base of Mount Silam at mile 13 of the Lahad Datu-Tawau road.
+mile 13, lahad datu-tawau road, base of mt. silam.; district lahad datu	feature:1733607:4000	Base of Mount Silam at mile 13 of the Lahad Datu-Tawau road.
+mile 15, quoin hill rd., tawau	feature:1749394:4000	Quoin Hill, Tawau (mile 15 of the Quoin Hill road).
+mile 70.5 kudat- kota belud rd., kudat	unit:MYS.13.9_1	Mile 70.5 on the Kudat-Kota Belud road; starting point not stated, so Kudat district.
+mile 70½ kudat-kota belud road; district kudat	unit:MYS.13.9_1	Mile 70.5 on the Kudat-Kota Belud road; starting point not stated, so Kudat district.
+mile 82 1/2, labuk road. based bukit tangkunan	feature:1741695:4000	Base of Bukit Tangkunan at mile 82.5 of the Labuk road.
+mile 82½, labuk road, based of bukit tangkunan.; district sandakan	feature:1741695:4000	Base of Bukit Tangkunan at mile 82.5 of the Labuk road.
+mile sixyseven. beaufort f. d. (jesselton interior district)	unit:MYS.13.1_1	Mile 67, Beaufort forest district; road not stated.
+mount kinabalu national park, sabah	feature:1736631:25000	Kinabalu National Park; extent covers the park.
+mt kinabalu, sabah. mesilau cave	feature:10227207:5000	Mesilau Cave, Mount Kinabalu (cave not in gazetteer).
+mt. kinabalu, sabah. mesilau cave	feature:10227207:5000	Mesilau Cave, Mount Kinabalu (cave not in gazetteer).
+mt. kinabalu.; tenompok, by trail to dallas	feature:7468054:3000	Tenompok, Mount Kinabalu, by the trail to Dallas.
+mt. kinabalu: pinosuk plateau	feature:1750088:4000	Pinosuk Plateau, Mount Kinabalu.
+mt. kinabalu; mesilau cave	feature:10227207:5000	Mesilau Cave, Mount Kinabalu (cave not in gazetteer).
+nabawan-pendewan. keningau. lowland forest	feature:1734175:8000	Between Nabawan and Pendewan (Pandewan).
+native timber, special lic. sg. sipit., semporana	feature:1733643:8000	Sungai Sipit, Semporna (Semporana); extent covers the river.
+nepenthes rajah trail, mesilau, mount kinabalu national park	feature:10227207:5000	Nepenthes rajah trail, Mesilau, Kinabalu Park.
+north boreno; district beaufort; kawang f.r	feature:1733452:5000	Kawang forest reserve; GADM places Kawang in Papar, the label in Beaufort.
+north boreno; district jesselton; pulau gaya	feature:1736685:4000	Pulau Gaya, Jesselton (Kota Kinabalu).
+north boreno; district sipitang; forest reserve, mile 5	feature:1733868:9000	Sipitang forest reserve at mile 5; direction not given.
+north borneo. district jesselton. gaya is. (west)	feature:1736685:4000	Gaya Island (west), Jesselton = Pulau Gaya, Kota Kinabalu.
+north borneo: mt kinabalu, pinosuk plateau. sungei ben vangan	feature:1750088:5000	Pinosuk Plateau; Sungei Ben Vangan (Bembangan) not in gazetteer.
+north borneo; (sandakan); mempikit, keningau	unit:MYS.13.3_1	Mempikit not in gazetteer; Keningau district.
+north borneo; district jesselton; gaya is. (west)	feature:1736685:4000	Gaya Island (west), Jesselton = Pulau Gaya, Kota Kinabalu.
+north borneo; district kota belud; kelawat f.res	feature:1768469:5000	Kelawat forest reserve at Kampong Kelawat, Kota Belud.
+north borneo; district kota belud; kelawat forest reserve	feature:1736655:5000	Kelawat Forest Reserve, Kota Belud.
+north borneo; district lahad datu; pulau tabawan	feature:1733617:3000	Pulau Tabawan, Lahad Datu; GADM places it in Kunak.
+north borneo; district tawau; summit of tanjong batu hill, 3 miles n. of tawau	offset:1734199:4828:0:1500	Summit of Tanjong Batu hill, 3 miles N of Tawau.
+north borneo; mile sixtyseven. beaufort f. d. (jesselton interior district)	unit:MYS.13.1_1	Mile 67, Beaufort forest district; road not stated.
+north borneo; tanjong aru, jesselton	feature:1733435:3000	Tanjong Aru, Jesselton = Tanjung Aru, Kota Kinabalu.
+northwest borneo, terr. of north borneo (state of sabah), southern slope of mt. kinabalu, eastern route at left bank of the eastern attributary of the sungai [river] mesilau, at old trail from mesilau cave to janet's halt	feature:10227207:5000	Mesilau Cave and the old trail towards Janet's Halt, south side of Mount Kinabalu (cave not in gazetteer).
+northwest borneo, terr. of north borneo (state of sabah), southern slope of mt. kinabalu, eastern route, penosok plateau, at camp site of the royal society camp, on the small plateau between the two attributaries of the sungai [river] mesilau	feature:1750088:4000	Royal Society camp on the Penosok (Pinosuk) plateau, Mount Kinabalu.
+northwest borneo, terr. of north borneo, southern slope of mt. kinabalu, eastern route at left bank of the eastern attributary of the sungai [river] mesilau, underneath the large landslide above mesilau cave, at old trail from mesilau cave to janet's halt	feature:10227207:5000	Mesilau Cave and the old trail towards Janet's Halt, south side of Mount Kinabalu (cave not in gazetteer).
+northwest borneo,terr. of north borneo (state of sabah),southern slope of mt. kinabalu,eastern route, at left bank of the eastern attributary of the sungai (river) mesilau, underneath the large landslide above the mesilau cave, at old trail from mesilau cave to janet's halt	feature:10227207:5000	Mesilau Cave and the old trail towards Janet's Halt, south side of Mount Kinabalu (cave not in gazetteer).
+northwest borneo,terr. of north borneo (state of sabah),southern slope of mt. kinabalu,eastern route, at upper most edge of the large landslide above the left bank of the eastern attributary of the sungai (river) mesilau, little above and opposite the camp site underneath the mesilau cave	feature:10227207:5000	Mesilau Cave and the old trail towards Janet's Halt, south side of Mount Kinabalu (cave not in gazetteer).
+northwest borneo,terr. of north borneo (state of sabah),southern slope of mt. kinabalu,eastern route, in the large landslide above the left bank of the eastern attributary of the sungai (river) mesilau, little above and opposite the camp site underneath the mesilau cave	feature:10227207:5000	Mesilau Cave and the old trail towards Janet's Halt, south side of Mount Kinabalu (cave not in gazetteer).
+p. gaya f.r. jesselton district	feature:1736685:4000	Pulau Gaya forest reserve, Jesselton (Kota Kinabalu).
+path to agriculture station kampung babagon; district penampang	feature:1733428:3000	Path to the agriculture station, Kampung Babagon, Penampang.
+path to agriculture station, kg. babagon, penampang	feature:1733428:3000	Path to the agriculture station, Kampung Babagon, Penampang.
+pinosuk plateau, mt. kinabalu golf course site, east bank of east mesilau river	feature:1750088:4000	Pinosuk Plateau, Mount Kinabalu golf course site.
+plants of borneo. malaysia. sabah. ranau district: ranau-tambunan road, 2 km e of ranau-tambunan district boundary. secondary vegetation on roadside	unit:MYS.13.17_1	2 km E of the Ranau-Tambunan district boundary on the Ranau-Tambunan road; the crossing point is not in the gazetteer, so Ranau district.
+plants of borneo. ranau district: pig hill on e side of mt. kinabalu	feature:1736632:12000	Pig Hill, east side of Mount Kinabalu; not in gazetteer.
+poring, sg. mamut; district ranau	feature:9478867:4000	Poring, Sungai Mamut, Ranau.
+pulau gaya	unit:MYS.13_1	Pulau Gaya: two islands of this name in Sabah (Kota Kinabalu and Semporna); state only.
+pulau gaya, jesselton, n.borneo	feature:1736685:4000	Pulau Gaya, Jesselton (Kota Kinabalu).
+pulau gaya, kota kinabalu. sabah	feature:1736685:4000	Pulau Gaya, Jesselton (Kota Kinabalu).
+pulau gaya; district kota kinabalu	feature:1736685:4000	Pulau Gaya, Jesselton (Kota Kinabalu).
+pulau tabawan, lahad datu	feature:1733617:3000	Pulau Tabawan, Lahad Datu; GADM places it in Kunak.
+pulau timbun mata, mostyn. sabah	feature:1733628:6000	Pulau Timbun Mata, Mostyn; GADM places it in Semporna.
+purak mato hs; district kota belud	feature:1736673:3000	Purak Mato H.S. = Purak Mata; GADM places it in Tuaran, the label in Kota Belud.
+ranau district: along east mesilau river between mt. kinabalu golf course site and mesilau cave	feature:10227207:5000	East Mesilau River between the golf course site and Mesilau Cave.
+ranau district: mount kinabalu, bambangan ridge	feature:1736632:12000	Bambangan ridge, Mount Kinabalu; not in gazetteer.
+ranau district: pig hill on e side of mt. kinabalu	feature:1736632:12000	Pig Hill, east side of Mount Kinabalu; not in gazetteer.
+ranau district: pinosuk plateau, mt. kinabalu golf course site, east bank of east mesilau river	feature:1750088:4000	Pinosuk Plateau, Mount Kinabalu golf course site.
+ranau-tambunan road, 2 km e of ranau-tambunan district boundary	unit:MYS.13.17_1	2 km E of the Ranau-Tambunan district boundary on the Ranau-Tambunan road; the crossing point is not in the gazetteer, so Ranau district.
+ranau-tambunan road, 2 km e of ranau-tambunan district boundary. crocker or trusmadi formation	unit:MYS.13.17_1	2 km E of the Ranau-Tambunan district boundary on the Ranau-Tambunan road; the crossing point is not in the gazetteer, so Ranau district.
+ranau.:pinosuk plateau, mt.kinabalu golf site, east bank of e. mesilau r	feature:1750088:4000	Pinosuk Plateau, Mount Kinabalu golf course site.
+s. end of gaya island f.r., jesselton. n.borneo	feature:1736685:4000	S end of Gaya Island forest reserve, Jesselton = Pulau Gaya, Kota Kinabalu.
+sabah, bukit kulung. district ranasu	unit:MYS.13.17_1	Bukit Kulung not in gazetteer; Ranasu taken as Ranau.
+sabah, interior residency, sg.pa sia in neighbourhood of long pa sia air strip	feature:1733756:3000	Sungai Pa Sia near the Long Pa Sia airstrip.
+sabah, jalan pegalan, tambunan	unit:MYS.13.21_1	Jalan Pegalan not in gazetteer; Tambunan district.
+sabah, labuk & sugat, bukit tangkunan, mile 86, labuk road	feature:1741695:4000	Bukit Tangkunan at mile 86 of the Labuk road.
+sabah. district gaya island. p. gaya f.r	feature:1736685:4000	Pulau Gaya forest reserve, Jesselton (Kota Kinabalu).
+sabah. telupid, bt. tawai forest reserve, sg. meliau	feature:1733561:8000	Bukit Tawai forest reserve, Sungai Meliau, Telupid.
+sandakan zone, g. tawai; ridge towards mountain top	feature:1733561:3000	G. Tawai, ridge towards the summit.
+sandakan,p. gaya f. r. district jesselton	feature:1736685:4000	Pulau Gaya, Jesselton district (Kota Kinabalu); 'Sandakan' on the label ignored.
+sandakan. gaya island (west). jesselton district	feature:1736685:4000	Pulau Gaya, Jesselton district (Kota Kinabalu); 'Sandakan' on the label ignored.
+sg.bembangan, mt.kinabalu, pinosuk plateau	feature:1750088:5000	Pinosuk Plateau; Sungai Bembangan not in gazetteer.
+sg.talupit- near boundary of mt. templer f.r., kota belud,sabah	feature:1742017:6000	Sungai Talupit, near the boundary of Mt. Templer forest reserve, Kota Belud.
+sungai damit; district membakut	feature:1776544:8000	Sungai Damit (Dammit), Membakut; extent covers the river.
+sungei gajah, simporna	unit:MYS.13.19_1	Sungei Gajah not in gazetteer in Sabah; Simporna = Semporna district.
+sungei talupit-near boundary of mt. templer f.res.; district kota belud	feature:1742017:6000	Sungai Talupit, near the boundary of Mt. Templer forest reserve, Kota Belud.
+tanjong aru, jesselton	feature:1733435:3000	Tanjong Aru, Jesselton = Tanjung Aru, Kota Kinabalu.
+tanjong. aru, jesselton	feature:1733435:3000	Tanjong Aru, Jesselton = Tanjung Aru, Kota Kinabalu.
+tenom ,near pangi., sabah	feature:1733884:3000	Near Pangi, Tenom.
+tinutudan, melalap; district tenom	feature:1733881:3000	Tinutudan (Mount Tinutudan), Melalap, Tenom.
+ulu sg. kun kun ± 10 miles from road junction; district telupid	feature:1759119:16000	Ulu Sungai Kun Kun, about 10 miles from a road junction.
+west south of bt. tangkunan, telupid; district sandakan	feature:1741695:4000	SW of Bukit Tangkunan, Telupid.
+ws of bt. tangkunan, telupid, sandakan	feature:1741695:4000	SW of Bukit Tangkunan, Telupid.
+bkt. braang near kpg. wah, padawan, 1st div.; on summit of gunong braang	feature:1734533:1000	Summit of Gunung Braang, near Kampung Wah, Padawan.
+bukit manok, padawan, 38 miles from kuching	feature:1734518:10000	Bukit Manok, Padawan, 38 miles from Kuching; hill not in gazetteer.
+mt. santubong. at summit of santubong	feature:1735614:1000	Summit of Gunung Santubong.
+teng bukap, 32 nd mile padawan rd., kuching, 1 st div	feature:1740193:2000	Teng Bukap, mile 32 of the Padawan road.
+teng bukap, 32nd mile padawan road, kuching, 1st div	feature:1740193:2000	Teng Bukap, mile 32 of the Padawan road.
+kampong aru, jesselton. north borneo	feature:1733435:3000	Kampong Aru, Jesselton taken as Tanjung Aru, Kota Kinabalu (the gazetteer's Kampung Aru is in Lawas).
+kg. aru, jesselton	feature:1733435:3000	Kampong Aru, Jesselton taken as Tanjung Aru, Kota Kinabalu (the gazetteer's Kampung Aru is in Lawas).
+north borneo; kampong aru, jesselton	feature:1733435:3000	Kampong Aru, Jesselton taken as Tanjung Aru, Kota Kinabalu (the gazetteer's Kampung Aru is in Lawas).
+bkt. berar, g. mulu national park, 4th division	feature:6942283:20000	Bukit Berar in Gunung Mulu National Park; hill not in gazetteer; extent covers most of the park.
+bt.berar, g.mulu n.p. 4th div	feature:6942283:20000	Bukit Berar in Gunung Mulu National Park; hill not in gazetteer; extent covers most of the park.
+flora of sarawak. kelabit highlands; bario, beyond airstrip	feature:1737824:3000	Bario, beyond the airstrip, Kelabit Highlands.
+kalabit highlands, bario, pamerarioriver	feature:1737824:5000	Pamerario (Pa Mario) river at Bario, Kelabit Highlands.
+kelabit highlands; bario	feature:1737824:5000	Pamerario (Pa Mario) river at Bario, Kelabit Highlands.
+pamerario river. kelahit highlands, bario	feature:1737824:5000	Pamerario (Pa Mario) river at Bario, Kelabit Highlands.
+sarawak, kalabit highlands, bario, pamerarioriver	feature:1737824:5000	Pamerario (Pa Mario) river at Bario, Kelabit Highlands.
+sg. menalio, pa dappur, bario, 4th division	feature:1756140:5000	Sungai Menalio, Pa Dappur, Bario.
+sg.menalio, pa dappur, bario, 4th div	feature:1756140:5000	Sungai Menalio, Pa Dappur, Bario.
+kalabit highland, baram dist. ,4th div	feature:1737824:30000	Kelabit Highlands, centred on Bario; extent covers the plateau.
+kelabit highland, baram district, 4th div	feature:1737824:30000	Kelabit Highlands, centred on Bario; extent covers the plateau.
+1st div., bidi, gunong tabai near goldmine	feature:1742370:2000	Gunong Tabai at Bidi, near the gold mine.
+1 st div. g. tabai near gold mine	feature:1742370:2000	G. Tabai = Gunong Tabai, Bau (1st Division), near the gold mine; corrects the earlier district-level decision.
+bau dist.; seburan, sarawak	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+bau district: seburan	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+bau district; seburan	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+bau hills ca. 3 km sw of bau on road to krokong	offset:1734539:3000:225:2000	Bau hills, ca. 3 km SW of Bau on the road to Krokong.
+bidi cave	feature:1779027:2000	Bidi Cave at Bidi, Bau (cave not in gazetteer).
+bkt. numpang, tai ton	feature:1742190:3000	Bukit Numpang at Tai Ton, Bau; hill not in gazetteer.
+boring pijuru	feature:1770424:3000	Kampong Boring, Bau; Pijuru not in gazetteer.
+boring, pijuru, bau 1st division	feature:1770424:3000	Kampong Boring, Bau; Pijuru not in gazetteer.
+borneo, sarawak, bidi cave	feature:1779027:2000	Bidi Cave at Bidi, Bau (cave not in gazetteer).
+borneo; [sk mt. buan limestone]	feature:1734511:2000	SK Mt. Buan limestone = Gunung Buan Bidi, Bau.
+borneo; bau district: bau hills ca. 3 km sw of bau on road to krokong	offset:1734539:3000:225:2000	Bau hills, ca. 3 km SW of Bau on the road to Krokong.
+borneo; island or province sarawak; bidi caves	feature:1779027:2000	Bidi Caves at Bidi, Bau (caves not in gazetteer).
+district bau; jambusan	feature:1773171:3000	Jambusan, Bau.
+district bau; seburan	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+flora of sarawak. bau district: seburan	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+gunong tabal, tai ton, bidi road, krokong bau	feature:1742370:2000	Gunong Tabal taken as Gunong Tabai, between Tai Ton and Bidi, Bau.
+island or province sarawak; bidi cave mt	feature:1779027:2000	Bidi Cave at Bidi, Bau (cave not in gazetteer).
+jambusan, bau dist., sarawak	feature:1773171:3000	Jambusan, Bau.
+nw borneo, sarawak, 1st div., c. 30 km. sw of kuching, limestone hills near the village of bau, to the right of the small road leading to the gold mines	feature:1734539:5000	Limestone hills near Bau village, ca. 30 km SW of Kuching.
+seburan	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+seburan , bau dist., sarawak	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+seburan, bau	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+seburan. sarawak	feature:1746056:2000	Seburan = Seburan Mine, Bau.
+sungei bringin, pedas, n. sembilan	feature:1734851:5000	Sungei Bringin at Pedas, Negeri Sembilan; the service's match was a stream in Sarawak.
+bakelalan, 5th div.,sarawak	feature:1737624:3000	Bakelalan = Ba Kelalan, Lawas (5th Division).
+bau,sarawak	unit:MYS.14.2_1	Bau: town and district not distinguishable, so the district is used.
+bkt. numpang, tai ton, bau, kuching	feature:1742190:3000	Bukit Numpang at Tai Ton, Bau; hill not in gazetteer.
+bt.daya, bau, sarawak	unit:MYS.14.2_1	Bukit Daya not in gazetteer; Bau district.
+bukit kapor, bau district, kuching division. limestone forest	feature:1761989:2000	Bukit Kapor, Bau.
+division: 4; kelabit highlands, sarawak. buffalo grazed/shrubby area around pa dalih	feature:1737824:30000	Kelabit Highlands, centred on Bario; Pa Dalih not in gazetteer.
+g. buda, g. mulu n.p., 4th div	feature:1737726:4000	Gunung Buda, Gunung Mulu National Park.
+g. buda, g.mulu n.p. 4th div	feature:1737726:4000	Gunung Buda, Gunung Mulu National Park.
+g.mulu n.p., 4th div. baram dist	feature:6942283:20000	Gunung Mulu National Park; extent covers most of the park.
+gunong api, ulu melinau, tutoh, baram district. ne flank of mountain	feature:1737728:3000	NE flank of Gunung Api (Mount Api), Ulu Melinau.
+gunung api, miri	feature:1737728:3000	Gunung Api (Mount Api), Miri division.
+gunung api. ulu melinau, tutoh, baram dist. ne flank of mountain	feature:1737728:3000	NE flank of Gunung Api (Mount Api), Ulu Melinau.
+gunung mulu national park, miri division	feature:6942283:20000	Gunung Mulu National Park; extent covers most of the park.
+kampung baru, bario. kelabit highland	feature:1737824:4000	Kampung Baru, Bario.
+kpg. jambusan, bau kuching division	feature:1773171:3000	Jambusan, Bau.
+plants of borneo. sarawak. bau district: bau hills at tai tan mine area ca. 5 km sw of bau	feature:1742188:3000	Tai Tan taken as Tai Ton Mine, consistent with ca. 5 km SW of Bau.
+sarawak, kalabit highlands, bairo, pamerarioriver	feature:1737824:5000	Bairo = Bario; Pamerario (Pa Mario) river.
+sarawak, semengoh f.r., bau	unit:MYS.14.2_1	Semengoh forest reserve not in gazetteer; the label's Bau is used (Semengoh is near the Bau-Kuching boundary).
+sarawak. bau hills at tai tan mine area ca. 5 km sw of bau	feature:1742188:3000	Tai Tan taken as Tai Ton Mine, consistent with ca. 5 km SW of Bau.
+summit of tanjong batu hill, 3 miles n. of tawau	offset:1734199:4828:0:1500	Summit of Tanjong Batu hill, 3 miles N of Tawau.
+tai ton gold mining, bau limestone formation, kuching div	feature:1742188:2000	Tai Ton gold mine, Bau.
+bukit batu takon, kanching	feature:1742090:1500	Bukit Takun (Batu Takon), Kanching / Templer Park.
+bukit takun	feature:1742090:1500	Bukit Takun (Batu Takon), Kanching / Templer Park.
+bukit takun, kanching	feature:1742090:1500	Bukit Takun (Batu Takon), Kanching / Templer Park.
+bukit takun, templer park	feature:1742090:1500	Bukit Takun (Batu Takon), Kanching / Templer Park.
+bukit takun, templer park selangor, summit lime stone rock	feature:1742090:1500	Bukit Takun (Batu Takon), Kanching / Templer Park.
+selangod. bukit takun	feature:1742090:1500	Bukit Takun (Batu Takon), Kanching / Templer Park.
+hulu selangor, fraser's hill, gap road	feature:1732671:6000	The Gap road, Fraser's Hill (Bukit Fraser).
+malay peninsula. kepong, plantation, selangor	feature:1760605:4000	Kepong (plantation), Selangor/Kuala Lumpur.
+malaya, selangor, bukit thkun	feature:1742090:1500	Bukit Thkun taken as Bukit Takun, Selangor.
+flora of malaya. serdang, disturbed forest	feature:1735160:5000	Serdang, Selangor (several places of this name; Selangor's is the usual collecting locality).
+serdang	feature:1735160:5000	Serdang, Selangor (several places of this name; Selangor's is the usual collecting locality).
+selangor, malaya. bukit takun, kanching	feature:1742090:1500	Bukit Takun, Kanching.
+p. redang	feature:1736383:6000	Pulau Redang; extent covers the island.
+bukit kapor	feature:1761989:2000	Bukit Kapor, Bau (other labels in this set name Bau district).
+bukit langut f. r. ulu trengganu	unit:MYS.16.3_1	Bukit Langut forest reserve not in gazetteer; Ulu Trengganu = Hulu Terengganu district.
+flora of malaya. bukit langut f.r. ulu trengganu. virgin jungle	unit:MYS.16.3_1	Bukit Langut forest reserve not in gazetteer; Ulu Trengganu = Hulu Terengganu district.
+jungle path to bukit yong, jerteh ( flora do trengganu, malaya)	feature:1736405:8000	Jungle path to Bukit Yong, Jerteh (Jertih); the gazetteer's Bukit Yong is in Kelantan.
+p.redang, trengganu	feature:1736383:6000	Pulau Redang; extent covers the island.
+24th mile kota tinggi jemaluang rd	offset:1732738:38624:356:1000	Mile 24 on the Kota Tinggi-Jemaluang road; road distance taken as straight line towards Jemaluang.
+24th mile kota tinggi jemaluang rd., johore	offset:1732738:38624:356:1000	Mile 24 on the Kota Tinggi-Jemaluang road; road distance taken as straight line towards Jemaluang.
+24th mile kota tinggi-jemaluang rd, johore. roadside	offset:1732738:38624:356:1000	Mile 24 on the Kota Tinggi-Jemaluang road; road distance taken as straight line towards Jemaluang.
+beside logging track, buffer zone, endau-rompin national park	feature:6941842:25000	Buffer zone of Endau-Rompin National Park; extent covers the park.
+eastern boundary of segamat wild life reserve, johore	unit:MYS.1.10_1	Eastern boundary of Segamat wildlife reserve; reserve not in gazetteer, so Segamat district.
+flora of johore. virgin jungle reserve, 20th m.s., jalan mersiing, kluang, johore	offset:1732811:32187:53:1500	Mile 20 on the Mersing road from Kluang; road distance taken as straight line towards Mersing.
+flora of malaya. 24 th mile kota tinggi jemaluang rd. johore. roadside	offset:1732738:38624:356:1000	Mile 24 on the Kota Tinggi-Jemaluang road; road distance taken as straight line towards Jemaluang.
+flora of malaya. eastern boundary of segamat. wild life reserve, johore	unit:MYS.1.10_1	Eastern boundary of Segamat wildlife reserve; reserve not in gazetteer, so Segamat district.
+flora of malaya. gn. ledang nw johore. besides rocky water falls	feature:1732844:3000	Waterfalls on Gunung Ledang, NW Johor.
+jln kota tinggi, johore	feature:1732738:10000	Jalan Kota Tinggi; road section not stated.
+johore - kota tinggi road, 9 miles from kota tinggi, johore	offset:1732738:14484:208:1000	9 miles from Kota Tinggi on the Johor-Kota Tinggi road; road distance taken as straight line towards Johor Bahru.
+johore. 4 km south of kota tinggi	offset:1732738:4000:180:500	4 km south of Kota Tinggi.
+johore; 36m.s. johore baru towards mersing (ulu sedeli f. r.)	offset:1732752:57936:5:1500	Mile 36 from Johor Bahru towards Mersing (Ulu Sedeli forest reserve); road distance taken as straight line.
+kluang, lenggor fr	feature:1762114:8000	Lenggor forest reserve, located by Kangkar Lenggor.
+malaya. 36m.s. johore baru towards mersing (ulu sedeli f.r.)	offset:1732752:57936:5:1500	Mile 36 from Johor Bahru towards Mersing (Ulu Sedeli forest reserve); road distance taken as straight line.
+malaya. jln kota tinggi, johore. lowland forest	feature:1732738:10000	Jalan Kota Tinggi; road section not stated.
+malaya. malaysia, johor, kluang, endau-rompin s.p., sg. selai, g.chabang	feature:6941842:20000	Sungai Selai, Endau-Rompin State Park; extent covers the park.
+malaysia, johor, muar, gunung ledang forest reserve, sagil, trail to summit	feature:1732844:3000	Trail from Sagil to the summit of Gunung Ledang.
+muar, g. ledang f. r., sagil, trail to summit	feature:1732844:3000	Trail from Sagil to the summit of Gunung Ledang.
+muar, g. ledang f.r., sagil, trail to summit	feature:1732844:3000	Trail from Sagil to the summit of Gunung Ledang.
+peninsular malaysia; kluang, lenggor fr	feature:1762114:8000	Lenggor forest reserve, located by Kangkar Lenggor.
+singapore	none	Singapore: not in Malaysia.
+station johore - kota tinggi road 9 miles from kota jinggi , johore, malaya	offset:1732738:14484:208:1000	9 miles from Kota Tinggi (Jinggi) on the Johor-Kota Tinggi road; road distance taken as straight line towards Johor Bahru.
+sungei yu	none	Sungei Yu: several streams of this name in different states; no state given.
+virgin jugle reserve, 20th m. s., jalan mersiing, kluang, johore	offset:1732811:32187:53:1500	Mile 20 on the Mersing road from Kluang; road distance taken as straight line towards Mersing.
+kedah. gunong jerai (kedah peak). on forest hillside south of government bungalow	feature:1735480:3000	Gunong Jerai (Kedah Peak), Kedah; GeoNames wrongly lists Kedah Peak as a name of Bukit Kadah, Kelantan.
+kedah: gunong jerai (kedah peak)	feature:1735480:3000	Gunong Jerai (Kedah Peak), Kedah; GeoNames wrongly lists Kedah Peak as a name of Bukit Kadah, Kelantan.
+padang besar	feature:1736271:3000	Padang Besar (border town, Perlis/Kedah).
+"kedah,pulan langkawi"	feature:1222392:20000	Pulau Langkawi; extent covers the island.
+betw. kuah & the sanatorium (p. langkawi)	feature:1222396:5000	Between Kuah and the sanatorium, Pulau Langkawi.
+langkawi island resort, pulau langkawi	feature:1222392:20000	Langkawi Island Resort, Pulau Langkawi; resort not in gazetteer, extent covers the island.
+langkawi island resort, pulau langkawi rocky headland secondary	feature:1222392:20000	Langkawi Island Resort, Pulau Langkawi; resort not in gazetteer, extent covers the island.
+decaspermum montanum ridl. kedah peack	feature:1735480:3000	Kedah Peack = Kedah Peak = Gunung Jerai.
+flora of malaya. sungkup forest reserve, kedah. low lying land flat approaching north facing slope of bukit sungkup	unit:MYS.2_1	Sungkup forest reserve and Bukit Sungkup not in gazetteer; Kedah.
+kampong naka	feature:6853529:3000	Kampong Naka, Padang Terap, Kedah.
+kedah, kuala muda, gunung jerai. main road up the mountain	feature:1735480:4000	Main road up Gunung Jerai, Kuala Muda.
+kedah. jeri state park, n. slope	feature:1735480:4000	Jeri (Jerai) state park, north slope.
+flora of malaya. w. kelantan, s. nenggiri, gua jaya at k. jenera. limestone hill	feature:7469637:1000	Gua Jaya at Kuala Jenera, Sungai Nenggiri, Kelantan.
+gua teja, sungai betis	feature:1734644:10000	Gua Teja on Sungai Betis; cave not in gazetteer.
+w. kelantan, s. nenggiri, gua jaya at k. jenera	feature:7469637:1000	Gua Jaya at Kuala Jenera, Sungai Nenggiri, Kelantan.
+gunong jerai (kedah peak)	feature:1735480:3000	Gunong Jerai (Kedah Peak), Kedah; GeoNames wrongly lists Kedah Peak as a name of Bukit Kadah, Kelantan.
+gunong jerai kedah peak	feature:1735480:3000	Gunong Jerai (Kedah Peak), Kedah; GeoNames wrongly lists Kedah Peak as a name of Bukit Kadah, Kelantan.
+malaya. gunong terai (kedah peak), kedah	feature:1735480:3000	Gunong Terai taken as Gunong Jerai (Kedah Peak), Kedah.
+malay peninsula, pasir mas	feature:1736372:5000	Pasir Mas, Kelantan.
+malay peninsula, pasir mas, kelanatan	feature:1736372:5000	Pasir Mas, Kelantan.
+flora of the malay peninsula	none	Malay Peninsula only.
+kepong plantations	feature:1760605:4000	Kepong plantations.
+malay peninsula	none	Malay Peninsula only.
+bkt. bruang, state land forest	unit:MYS.6_1	Bukit Bruang (Beruang): three hills of this name in Melaka; state only.
+bkt. bruang, state land forest, malacca	unit:MYS.6_1	Bukit Bruang (Beruang): three hills of this name in Melaka; state only.
+flora of malaya. bkt. bruang, state land forest, malacca	unit:MYS.6_1	Bukit Bruang (Beruang): three hills of this name in Melaka; state only.
+malay peninsula. state of malacca. [?]machan	unit:MYS.6_1	State of Malacca; the place name (Machan, Brisin, Bukit Sabukon) not in gazetteer.
+malay peninsula. state of malacca. brisin [interpreted]	unit:MYS.6_1	State of Malacca; the place name (Machan, Brisin, Bukit Sabukon) not in gazetteer.
+malay peninsula. state of malacca. bukit sabukon	unit:MYS.6_1	State of Malacca; the place name (Machan, Brisin, Bukit Sabukon) not in gazetteer.
+tanjong bidara, malacca	feature:1779029:2000	Tanjong Bidara, Malacca.
+is. pertang [biutong]	feature:1734832:5000	Pertang, Jelebu; Biutong not in gazetteer.
+pasoh forest reserve	feature:1751881:5000	Pasoh Forest Reserve.
+pasoh forest reserve. 100 m east of main trail between plots 2 and 3	feature:1751881:3000	Pasoh Forest Reserve, near the research station and plots.
+pasoh forest reserve. near the station compound	feature:1751881:3000	Pasoh Forest Reserve, near the research station and plots.
+kg. jawa serting tengah, near k. pilah, negri sembilan. roadside	feature:8536706:3000	Kampung Jawa, Serting Tengah, near Kuala Pilah.
+kg. jawa serting tengah, near k. pilah, negri semilan. roadside	feature:8536706:3000	Kampung Jawa, Serting Tengah, near Kuala Pilah.
+kg. jawa, serting tengah. swampy	feature:8536706:3000	Kampung Jawa, Serting Tengah, near Kuala Pilah.
+malaya. sg. menyala f.r. track to sp. 103	feature:1754929:3000	Sungai Menyala forest reserve, track to SP 103.
+negri sembilan: vicnity of sungei linggi	feature:1734746:10000	Vicinity of Sungei Linggi; extent covers the river.
+sg. menyala f. r. track to s. p. 103	feature:1754929:3000	Sungai Menyala forest reserve, track to SP 103.
+sg. menyala f.r. track to sp. 103	feature:1754929:3000	Sungai Menyala forest reserve, track to SP 103.
+flora of malaya. 1m.s. gemas to tampin	offset:1734885:1609:253:2000	1 milestone from Gemas towards Tampin; road distance taken as straight line.
+negri sembilan; [pertentiau iniggi]	unit:MYS.7_1	Negeri Sembilan; Pertentiau Iniggi not found.
+[gunong senyum]	feature:1732588:3000	Gunung Senyum.
+kampong dato, tasek bera	feature:1779757:8000	Tasek Bera (Tasik Bera); extent covers the lake and swamp.
+kuim, n. end of tasek bera	feature:1779757:8000	Tasek Bera (Tasik Bera); extent covers the lake and swamp.
+malaya, pulau kelekayet, tasek bera	feature:1779757:8000	Tasek Bera (Tasik Bera); extent covers the lake and swamp.
+tasek bera	feature:1779757:8000	Tasek Bera (Tasik Bera); extent covers the lake and swamp.
+flora of the malay archipelago	none	Malay Archipelago only.
+lipis, merapoh, gua tanggang	feature:7475087:1000	Gua Tanggang, Merapoh, Lipis.
+malay archipelago	none	Malay Archipelago only.
+malay archipelago. lang	none	Malay Archipelago only.
+malaysia, pahang, lipis, merapoh, gua tanggang	feature:7475087:1000	Gua Tanggang, Merapoh, Lipis.
+pahang, lipis, merapoh, gua tanggang	feature:7475087:1000	Gua Tanggang, Merapoh, Lipis.
+[tasek bermk pahang sleet 30/15]	feature:1779757:8000	Tasek Bermk taken as Tasek Bera, Pahang (interpretation of a garbled label).
+pahang pulau tioman gunong rokam	feature:1734910:12000	Gunong Rokam on Pulau Tioman; peak not in gazetteer, extent covers the island.
+fraser's hill; near reservoir	feature:1732671:4000	Near the reservoir, Fraser's Hill.
+bkt. braang near kpg. wah, padawan, 1st div	feature:1734533:1500	Bukit Braang (Gunung Braang) near Kampung Wah, Padawan.
+bpaser, tasek bera, pahang, malaysia	feature:1779757:8000	Tasek Bera, Pahang; Bpaser not in gazetteer.
+bt. braag near kampung wah. padawan, 1st div	feature:1734533:1500	Bukit Braag (Gunung Braang) near Kampung Wah, Padawan.
+bukit petri. found in village	none	Bukit Petri: several hills of this name in different states; no state given.
+flora of fraser's hill pahang. near reservoir	feature:1732671:4000	Near the reservoir, Fraser's Hill.
+flora of malaya. tasek bera fr. pahang	feature:1779757:8000	Tasek Bera forest reserve; extent covers the lake and swamp.
+flora of pahang. sungai yu	feature:1733060:10000	Sungai Yu, Pahang (the only one in Pahang); extent covers the river.
+kuim, n. end of tasek bera, pahang	feature:1779757:8000	Tasek Bera; Kuim / Kampong Bapak not in gazetteer.
+malaya. kampobg. bapak, tasek bera, pahang. within a settlement	feature:1779757:8000	Tasek Bera; Kuim / Kampong Bapak not in gazetteer.
+pahang, hulu selangor, fraser's hill, gap road	feature:1732671:6000	The Gap road, Fraser's Hill.
+tasek bera fr. pahang	feature:1779757:8000	Tasek Bera forest reserve; extent covers the lake and swamp.
+tasek bera. fort iskandar. pahang	feature:1779757:8000	Tasek Bera; Fort Iskandar was on Tasek Bera (georeferencer knowledge).
+sungai mawa	none	Sungai Mawa: several streams of this name in different states; no state given.
+flora of malaysia. perak. ipoh. gunung rapat	feature:1749013:2000	Gunung Rapat, Ipoh.
+gopeng. kuita gp	feature:1735267:5000	Gopeng; Kuita not in gazetteer.
+flora of malaya peninsula. maxwell's hill	feature:1755490:3000	Maxwell's Hill (Bukit Maxwell).
+maxwell's hill	feature:1755490:3000	Maxwell's Hill (Bukit Maxwell).
+[tasek bua. for iskardar]	feature:1779757:8000	Tasek Bua, For Iskardar taken as Tasek Bera, Fort Iskandar (interpretation of a garbled label).
+flora of the malay peninsula. perak. open bamboo forests	unit:MYS.9_1	Perak only.
+hab. perak. pretty[?] local	unit:MYS.9_1	Perak only.
+malay peninsula. perak. open bamboo forests near ulu kerling	feature:1732675:8000	Near Ulu Kerling (Kerling is just inside Selangor).
+perak	unit:MYS.9_1	Perak only.
+penang hill, penang	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve (consistent with the reviewed Penang Hill records).
+penang hill; penang	feature:1751180:3000	Penang Hill; extent covers the hill and its forest reserve (consistent with the reviewed Penang Hill records).
+sg. ruku-ruku. telupid	feature:1733560:10000	Sungai Ruku-Ruku near Telupid; not in gazetteer.
+tai ton gold mining	feature:1742188:2000	Tai Ton gold mine, Bau.
+merintaman f.r., sipitang	feature:1733870:5000	Merintaman forest reserve at Marintaman, Sipitang; extent estimated.
+merintaman f.res.; district sipitang	feature:1733870:5000	Merintaman forest reserve at Marintaman, Sipitang; extent estimated.
