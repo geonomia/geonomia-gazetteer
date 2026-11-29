@@ -9,6 +9,7 @@ sets it from the Makefile.
 import asyncio
 import json
 import os
+import re
 from pathlib import Path
 
 import pytest
@@ -199,11 +200,28 @@ def test_preview(ds):
     assert get(ds, BASE + "/preview?id=nope").status_code == 404
 
 
+def svgs(html):
+    """{aria-label: svg markup} for each image in a preview."""
+    return {m.group(1): m.group(0) for m in
+            re.finditer(r'<svg[^>]*aria-label="([^"]*)".*?</svg>', html, re.S)}
+
+
 def test_preview_outline(ds):
-    district = get(ds, BASE + "/preview?id=MYS.1.4_1").text
-    assert district.count("<path") == 2            # the state, then the district
-    state = get(ds, BASE + "/preview?id=MYS.1_1").text
-    assert state.count("<path") == 1
+    district = svgs(get(ds, BASE + "/preview?id=MYS.1.4_1").text)
+    assert district["Outline of Kota Tinggi, Johor"].count("<path") == 2  # state, district
+    state = svgs(get(ds, BASE + "/preview?id=MYS.1_1").text)
+    assert state["Outline of Johor"].count("<path") == 1
+
+
+def test_preview_overview(ds):
+    for gid in ("MYS.1.4_1", "MYS.1_1"):
+        overview = svgs(get(ds, BASE + f"/preview?id={gid}").text)[
+            "Location of Johor in Malaysia"]
+        paths = re.findall(r'<path d="([^"]*)"', overview)
+        assert len(paths) == 2                     # all states, then Johor
+        assert paths[1] in paths[0] and len(paths[0]) > 5 * len(paths[1])
+        assert 'width="220"' in overview
+    assert get(ds, BASE).json()["preview"]["width"] == 680
 
 
 # --- canned query (for MCP clients) ----------------------------------------

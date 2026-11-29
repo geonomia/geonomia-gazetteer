@@ -334,7 +334,7 @@ def manifest(datasette, request):
         "schemaSpace": config.get("schema_space", "https://gadm.org/"),
         "defaultTypes": TYPES,
         "view": {"url": base + "/view/{{id}}"},
-        "preview": {"url": base + "/preview?id={{id}}", "width": 460, "height": 180},
+        "preview": {"url": base + "/preview?id={{id}}", "width": 680, "height": 180},
         "batchSize": 10,
         "suggest": {
             "entity": service("/suggest/entity"),
@@ -400,6 +400,62 @@ async def outline_svg(db, unit):
     )
 
 
+_STATES_CACHE = {}
+
+
+async def malaysia_states(db):
+    """All state outlines, simplified for a small overview map, with the
+    country's bounding box. Cached per database file; None if SpatiaLite is
+    not loaded."""
+    key = getattr(db, "path", None) or id(db)
+    if key not in _STATES_CACHE:
+        try:
+            rows = (await db.execute(
+                """
+                select gid, AsSVG(SimplifyPreserveTopology(geometry, 0.05), 1, 2) as path,
+                       min_lon, min_lat, max_lon, max_lat
+                from gadm_units where level = 1 and geometry is not null
+                """)).rows
+        except Exception:  # SpatiaLite not loaded
+            return None
+        rows = [r for r in rows if r["path"]]
+        if not rows:
+            return None
+        _STATES_CACHE[key] = {
+            "paths": {r["gid"]: r["path"] for r in rows},
+            "bbox": (min(r["min_lon"] for r in rows), min(r["min_lat"] for r in rows),
+                     max(r["max_lon"] for r in rows), max(r["max_lat"] for r in rows)),
+        }
+    return _STATES_CACHE[key]
+
+
+async def overview_svg(db, unit):
+    """A small map of Malaysia with the unit's state highlighted and the
+    unit's centre marked, for orientation beside the detailed outline."""
+    states = await malaysia_states(db)
+    state_gid = unit["gid"] if unit["type"] == "state" else unit["admin1_gid"]
+    if not states or state_gid not in states["paths"]:
+        return ""
+    min_lon, min_lat, max_lon, max_lat = states["bbox"]
+    width, height = max_lon - min_lon, max_lat - min_lat
+    pad = max(width, height) * 0.02
+    view_box = (f"{min_lon - pad:.3f} {-max_lat - pad:.3f} "
+                f"{width + 2 * pad:.3f} {height + 2 * pad:.3f}")
+    stroke = 'vector-effect="non-scaling-stroke" stroke-width="1" fill-rule="evenodd"'
+    dot = max(width, height) * 0.012
+    return (
+        f'<svg viewBox="{view_box}" width="220" height="80" '
+        f'preserveAspectRatio="xMidYMid meet" role="img" '
+        f'aria-label="Location of {_escape(unit["admin1_name"])} in Malaysia">'
+        f'<path d="{" ".join(states["paths"].values())}" fill="#dddddd" '
+        f'stroke="#ffffff" {stroke}/>'
+        f'<path d="{states["paths"][state_gid]}" fill="#2f7fbf" fill-opacity="0.45" '
+        f'stroke="#1d5a8a" {stroke}/>'
+        f'<circle cx="{unit["lon"]}" cy="{-unit["lat"]}" r="{dot:.4f}" fill="#c0392b"/>'
+        f"</svg>"
+    )
+
+
 UNIT_COLUMNS = ("gid, level, type, name, label, admin1_gid, admin1_name, unit_type, "
                 "lat, lon, uncertainty_m, area_km2, min_lat, min_lon, max_lat, max_lon")
 
@@ -413,9 +469,9 @@ async def preview_view(request, datasette):
         return Response.html("<p>Unknown GADM unit</p>", status=404)
     u = dict(rows[0])
     link = datasette.urls.row(name, "gadm_units", tilde_encode(gid))
-    svg = await outline_svg(db, u)
+    svg = await outline_svg(db, u) + await overview_svg(db, u)
     html = f"""<!doctype html><html><head><meta charset="utf-8">
-<style>body{{font:13px/1.4 system-ui,sans-serif;margin:8px;display:flex;gap:12px}}
+<style>body{{font:13px/1.4 system-ui,sans-serif;margin:8px;display:flex;gap:12px;align-items:flex-start}}
 th{{text-align:left;padding-right:8px;font-weight:600;color:#555;vertical-align:top}}
 svg{{flex:none}}</style></head>
 <body><div><div><a href="{_escape(link)}" target="_blank"><b>{_escape(u['label'])}</b></a></div>

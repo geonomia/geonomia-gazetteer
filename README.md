@@ -10,7 +10,7 @@ Tables with spatial data are shown on a map in the web interface, on an [OpenTop
   - The full-resolution GADM tables (`gadm_adm_0`, `gadm_adm_1` and `gadm_adm_2`, about 14 MB in all) are hidden from the table list because their maps would be slow to load. Spatial queries still use them.
 - **Column names.** The point column on `geonames` is called `geom`, not `geometry`, so that the `geonames` page gets only the cluster map. To map a query's points as GeoJSON, select `geom AS geometry`.
 - **One map per page.** `gadm_units` has `lat`/`lon` columns for its unit centres. To stop it getting a point map beside its polygon map, its table settings in `metadata.json` point `datasette-cluster-map` at columns that don't exist (`no_point_map`). Those table settings must also repeat the basemap, because Datasette ignores the instance-wide plugin settings for any table that has plugin settings of its own.
-- **OpenRefine preview.** The reconciliation service's preview shows each candidate's outline within its state.
+- **OpenRefine preview.** The reconciliation service's preview shows each candidate's outline within its state, beside a small map of Malaysia with that state highlighted.
 
 ## Reconciling localities to GADM units (OpenRefine)
 
