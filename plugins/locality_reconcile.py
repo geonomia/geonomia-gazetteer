@@ -335,7 +335,7 @@ def manifest(datasette, request):
         "schemaSpace": config.get("schema_space", "https://gadm.org/"),
         "defaultTypes": TYPES,
         "view": {"url": base + "/view/{{id}}"},
-        "preview": {"url": base + "/preview?id={{id}}", "width": 680, "height": 180},
+        "preview": {"url": base + "/preview?id={{id}}", "width": 460, "height": 240},
         "batchSize": 10,
         "suggest": {
             "entity": service("/suggest/entity"),
@@ -445,7 +445,7 @@ async def overview_svg(db, unit):
     stroke = 'vector-effect="non-scaling-stroke" stroke-width="1" fill-rule="evenodd"'
     dot = max(width, height) * 0.012
     return (
-        f'<svg viewBox="{view_box}" width="220" height="80" '
+        f'<svg viewBox="{view_box}" width="180" height="65" '
         f'preserveAspectRatio="xMidYMid meet" role="img" '
         f'aria-label="Location of {_escape(unit["admin1_name"])} in Malaysia">'
         f'<path d="{" ".join(states["paths"].values())}" fill="#dddddd" '
@@ -474,14 +474,15 @@ async def preview_view(request, datasette):
     html = f"""<!doctype html><html><head><meta charset="utf-8">
 <style>body{{font:13px/1.4 system-ui,sans-serif;margin:8px;display:flex;gap:12px;align-items:flex-start}}
 th{{text-align:left;padding-right:8px;font-weight:600;color:#555;vertical-align:top}}
-svg{{flex:none}}</style></head>
+svg{{flex:none;display:block}}
+.maps{{display:flex;flex-direction:column;align-items:center;gap:6px;flex:none}}</style></head>
 <body><div><div><a href="{_escape(link)}" target="_blank"><b>{_escape(u['label'])}</b></a></div>
 <div><code>{_escape(u['gid'])}</code></div><table>
 <tr><th>Type</th><td>{_escape(u['type'])} ({_escape(u['unit_type'])})</td></tr>
 <tr><th>Centre</th><td>{u['lat']}, {u['lon']}</td></tr>
 <tr><th>Uncertainty</th><td>{u['uncertainty_m']:,} m</td></tr>
 <tr><th>Area</th><td>{u['area_km2']:,} km&sup2;</td></tr></table></div>
-{svg}</body></html>"""
+<div class="maps">{svg}</div></body></html>"""
     return Response.html(html)
 
 

@@ -236,8 +236,9 @@ def test_preview_overview(ds):
         paths = re.findall(r'<path d="([^"]*)"', overview)
         assert len(paths) == 2                     # all states, then Johor
         assert paths[1] in paths[0] and len(paths[0]) > 5 * len(paths[1])
-        assert 'width="220"' in overview
-    assert get(ds, BASE).json()["preview"]["width"] == 680
+        assert 'width="180"' in overview
+    preview = get(ds, BASE).json()["preview"]
+    assert (preview["width"], preview["height"]) == (460, 240)
 
 
 # --- canned query (for MCP clients) ----------------------------------------
