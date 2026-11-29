@@ -178,9 +178,25 @@ def test_extend(ds):
     assert body["rows"]["nope"]["lat"] == []
 
 
+def test_extend_footprint(ds):
+    data = {"ids": ["MYS.1.4_1", "MYS.13_1", "nope"],
+            "properties": [{"id": "footprint_wkt"}, {"id": "label"}]}
+    body = post(ds, BASE, data={"extend": json.dumps(data)}).json()
+    district, state = body["rows"]["MYS.1.4_1"], body["rows"]["MYS.13_1"]
+    for row in (district, state):
+        assert row["footprint_wkt"][0]["str"].startswith("MULTIPOLYGON(((")
+    assert len(district["footprint_wkt"][0]["str"]) < 20000
+    assert district["label"] == [{"str": "Kota Tinggi, Johor"}]
+    assert body["rows"]["nope"]["footprint_wkt"] == []
+    db = ds.get_database("geonames")
+    valid = asyncio.run(db.execute("select ST_IsValid(GeomFromText(?, 4326))",
+                                   [district["footprint_wkt"][0]["str"]])).single_value()
+    assert valid == 1
+
+
 def test_propose_properties(ds):
     body = get(ds, BASE + "/extend/propose?type=district").json()
-    assert "uncertainty_m" in {p["id"] for p in body["properties"]}
+    assert {"uncertainty_m", "footprint_wkt"} <= {p["id"] for p in body["properties"]}
 
 
 def test_suggest_entity(ds):

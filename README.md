@@ -32,7 +32,7 @@ The instance runs a reconciliation service that takes a verbatim locality descri
 
 4. **Start reconciling.** Each candidate's ID is its GADM GID, e.g. `MYS.1.4_1` for Kota Tinggi, Johor.
 5. **Check what supported a candidate.** Hovering over a candidate shows a preview, and its description lists the names that supported it.
-6. **Add columns from the matched unit.** *Edit column → Add columns from reconciled values* can add the unit's name and state, its centre point (`lat`, `lon`), a point-radius uncertainty (`uncertainty_m`), its area and its bounding box.
+6. **Add columns from the matched unit.** *Edit column → Add columns from reconciled values* can add the unit's name and state, its centre point (`lat`, `lon`), a point-radius uncertainty (`uncertainty_m`), its area, its bounding box and its outline as WKT (`footprint_wkt`). The outline is the simplified display geometry (about 200 m tolerance, 5 decimal places, up to about 90 KB for Sabah), suitable for Darwin Core `footprintWKT` with `footprintSRS` EPSG:4326.
 
 ### How candidates are found
 

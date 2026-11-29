@@ -80,6 +80,7 @@ EXTEND_PROPERTIES = {
     "min_lon": ("Bounding box min longitude", "min_lon", "float"),
     "max_lat": ("Bounding box max latitude", "max_lat", "float"),
     "max_lon": ("Bounding box max longitude", "max_lon", "float"),
+    "footprint_wkt": ("Footprint WKT (WGS84, simplified ~200 m)", "footprint_wkt", "str"),
 }
 
 # Abbreviations and spelling variants common on Malaysian specimen labels.
@@ -538,9 +539,16 @@ async def extend_data(db, data):
     found = {}
     if ids:
         placeholders = ", ".join("?" for _ in ids)
-        result = await db.execute(
-            f"select {UNIT_COLUMNS} from gadm_units where gid in ({placeholders})", ids
-        )
+        sql = f"select {{}} from gadm_units where gid in ({placeholders})"
+        result = None
+        if "footprint_wkt" in requested:
+            try:
+                result = await db.execute(
+                    sql.format(UNIT_COLUMNS + ", AsText(geometry) as footprint_wkt"), ids)
+            except Exception:  # SpatiaLite not loaded: no footprint
+                result = None
+        if result is None:
+            result = await db.execute(sql.format(UNIT_COLUMNS), ids)
         found = {r["gid"]: dict(r) for r in result}
     rows = {}
     for gid in ids:
